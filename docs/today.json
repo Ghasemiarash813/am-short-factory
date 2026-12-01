@@ -1,76 +1,75 @@
 {
- "date": "2026-11-30",
- "generated_at_utc": "2026-11-30 13:23 UTC",
- "generated_at_tehran": "2026-11-30 16:53",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/46427678307",
+ "date": "2026-12-02",
+ "generated_at_utc": "2026-12-01 20:53 UTC",
+ "generated_at_tehran": "2026-12-02 00:23",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/46742443364",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "8,500-year-old settlement identified in Egypt’s Western Desert",
-   "source": "HeritageDaily",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOemFfbmE5RXhxUEFIVDNQZV9aTmNfTUN0VUREVzd0TnlyWEE3TUhQbTZFSElVcHY3OHVyOXBsUmdHNVVoU1BMZTF2d2F2eFdoZ2lZV0tQcm04ZFhZSklGQWpsTUNudkF4azhORldjSHdIbVE3OXloR2p5R1JxN1I0T3dHdDFrRWpwSWtydDItWlY5OE1IWmRVZUFnTXdUQTBfNEltTS0zbmc?oc=5",
-   "published": "2026-11-30 10:36 UTC",
-   "age_h": 2.8,
+   "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
+   "source": "Live Science",
+   "link": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
+   "published": "2026-12-01 18:44 UTC",
+   "age_h": 2.1,
    "score": 95,
-   "why": "8,500-year-old settlement in Egypt’s Western Desert — previously unknown, major prehistoric site",
-   "searchable_name": "8500-year-old settlement Egypt Western Desert"
+   "why": "New claim of Alexander the Great's tomb in Alexandria with credible source and 'shouldn't exist' tension",
+   "searchable_name": "Alexander the Great tomb Alexandria"
   },
   {
-   "title": "‘Discovery within discovery’ made in Egypt as satellites detect secret layer",
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VMWhvN3ItSmtmLUJINGhOc0pFU0ZlU3pXeWZHMlFYR3Z2T2FnX29EYUlrdXd2VmgyQkdGZGphalFwMkFacTdQZy1UWmxhMlFSUkpB?oc=5",
-   "published": "2026-11-30 10:12 UTC",
-   "age_h": 3.2,
+   "title": "Ancient Indonesians pulled out healthy teeth to 'show their identity,' 3,700-year-old skeletons reveal",
+   "source": "Live Science",
+   "link": "https://www.livescience.com/archaeology/ancient-indonesians-pulled-out-healthy-teeth-to-show-their-identity-3-700-year-old-skeletons-reveal",
+   "published": "2026-12-01 15:56 UTC",
+   "age_h": 4.9,
    "score": 88,
-   "why": "Satellites detect secret layer in Egypt — implies hidden structure, 'discovery within discovery'",
-   "searchable_name": "secret layer Egypt satellite detection"
+   "why": "Ancient Indonesians extracted teeth for status—unexpected human behavior in prehistoric society",
+   "searchable_name": "3700-year-old tooth extraction Indonesia"
   },
   {
-   "title": "Ancient cemetery with gold artifacts, ornate coffins unearthed in northern Egypt",
-   "source": "The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VYjdxMjlwMTlTQVRyQkVtWTN5T2REd3VfOHBPZkFaMmd4cE4xNmtOckNQNzFMeUlocklSX0dvUTNzNjhGcXU5alNydVJEb0ZXRDd3N2RrTXJJZDBY?oc=5",
-   "published": "2026-11-29 10:28 UTC",
-   "age_h": 26.9,
+   "title": "Life-sized, 1,800-year-old woman statue unearthed in Antalya's Perge ancient city",
+   "source": "Bianet",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2kwMXZ0bTI1RnFVZjJiV1lsZkIyT1pFNkhCWEZmX1JubHpDSnFFaEJlSTREWFRQWmhva3JkUUY1UjFzRTRpREMtNlVwOHNQR2RoS3JHZDBUYjdENkhid21Db3hXcEVnejlId1hfQV9nVWNTSXUxX2pPVHhXTTJQc3E4ckJtcG1ZZnJsVklyRXpKX0pnZVBkYkUxUzNjUklVUmpjSkI4TWRvUUduMUxXVWxB?oc=5",
+   "published": "2026-12-01 11:52 UTC",
+   "age_h": 9.0,
    "score": 82,
-   "why": "Ancient cemetery with gold artifacts and ornate coffins in northern Egypt — rare, visually striking, high-impact",
-   "searchable_name": "ancient cemetery gold artifacts northern Egypt"
+   "why": "Life-sized 1,800-year-old woman statue found in Antalya's Perge—rare, visual, and unexpected",
+   "searchable_name": "1800-year-old woman statue Perge"
   }
  ],
  "short": {
-  "title": "Teranothis: Cemetery With Gold Coffins Found #Shorts",
-  "title_plain": "Teranothis: Cemetery With Gold Coffins Found",
-  "hook": "Ancient cemetery with gold artifacts, ornate coffins unearthed in northern Egypt - it is the first such discovery at the site.",
+  "title": "Alexander's Sema Found in Alexandria #Shorts",
+  "title_plain": "Alexander's Sema Found in Alexandria",
+  "hook": "A 2,200-year-old royal burial complex in Alexandria may be Alexander the Great's Sema.",
   "overlay": [
-   "TERANOTHIS CEMETERY",
-   "BENEATH SAND"
+   "SEMA COMPLEX",
+   "BUILT FOR ALEXANDER?"
   ],
   "script": [
-   "Ancient cemetery with gold artifacts, ornate coffins unearthed in northern Egypt - it is the first such discovery at the site.",
-   "It spans Late Ptolemaic to early Roman periods, with most burials from 3rd to 2nd century BCE.",
-   "Hundreds of stone and wooden coffins were found, some shattered by looting, vandalism, and quarrying.",
-   "Pottery coffins show human faces, some with caricatured features, others anthropoid.",
-   "Remains show traces of mummification, resins, and painted cartonnage in red, blue, and gold.",
-   "Gold tongues, necklaces, scarabs, and Isis-Aphrodite figurines were found at the site, indicating Greco-Roman deity presence.",
-   "The presence of Greco-Roman deities in burials reflects local religious practices, not necessarily a fusion of beliefs.",
-   "Was the Isis-Aphrodite fusion a cultural blend or a local adaptation?",
+   "A 2,200-year-old royal burial complex in Alexandria may be Alexander the Great's Sema.",
+   "Historical accounts say his body was transported to Alexandria and buried there.",
+   "The structure is 135 by 122 feet, with iron clamps suggesting earthquake resistance.",
+   "An empty chamber, framed by parallel masonry, suggests a central burial space.",
+   "Coins from Ptolemy IV Philopator's reign link the site to royal construction records.",
+   "A 2009 statue in the gardens may depict Alexander the Great.",
+   "But experts question if it matches known features of a pyramid-shaped mausoleum?",
    "Tap the link below for the full case file."
   ],
-  "description": "An ancient cemetery at Tell Abu Bello in northern Egypt, linked to the site of Teranothis, spans Late Period to early Roman times. Burials date mainly to the 3rd–2nd century BCE, with some from the Late Period. Coffins show varied designs, including caricatured and anthropoid faces. Mummification traces and painted cartonnage in red, blue, and gold were found. Gold artifacts, including tongues and scarabs, and Greco-Roman deities like Isis-Aphrodite, indicate cultural fusion. The site reveals complex funerary practices across eras. Source: The Jerusalem Post, https://www.jpost.com/archaeology/article-916456\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Rowlandson, Thomas, 1756-1827 / Public domain / Wikimedia Commons; Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons; Wikimedia Commons / CC0 / Wikimedia Commons; Karen Green / CC BY-SA 2.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #egypt #Shorts",
+  "description": "A large stone structure in Alexandria, Egypt, may be part of the ancient Sema burial complex linked to Alexander the Great. The site, 135 by 122 feet, was built during Ptolemy IV Philopator's reign and contains an empty chamber framed by parallel masonry. Historical texts suggest Alexander's body was moved to Alexandria and buried there. However, experts question whether the structure matches known features of a royal mausoleum with a pyramid roof. The claim is still debated, and no human remains have been found. Source: Live Science, https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Carole Raddato from Frankfurt, Germany / CC BY-SA 2.0 / Wikimedia Commons; isawnyu / CC BY 2.0 / Wikimedia Commons; User:AlbertHerring / CC BY 3.0 / Wikimedia Commons; Joe Mabel / Public domain / Wikimedia Commons; Drhmmh / CC BY-SA 3.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #alexandria #shorts #Shorts",
   "tags": [
    "ancient egypt",
-   "teranothis",
-   "ptolemaic burial",
-   "greek egypt",
-   "mummification",
-   "cemetery discovery",
-   "menoufia",
-   "ishtar-aphrodite",
-   "coffins",
-   "archaeology"
+   "alexandria",
+   "sema complex",
+   "alexander the great",
+   "ptolemy iv",
+   "archaeological discovery",
+   "egyptian tombs",
+   "ancient burial",
+   "ptolemaic dynasty",
+   "alexandria archaeology"
   ],
-  "tags_csv": "ancient egypt, teranothis, ptolemaic burial, greek egypt, mummification, cemetery discovery, menoufia, ishtar-aphrodite, coffins, archaeology",
-  "pinned_comment": "Was the blending of Isis-Aphrodite a sign of cultural fusion or a local adaptation? The site shows both Greco-Roman and Egyptian religious elements in burial goods. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "tags_csv": "ancient egypt, alexandria, sema complex, alexander the great, ptolemy iv, archaeological discovery, egyptian tombs, ancient burial, ptolemaic dynasty, alexandria archaeology",
+  "pinned_comment": "Was the Sema built for Alexander the Great, or for Ptolemy IV's ancestors? The structure dates to Ptolemy IV's reign and includes iron clamps for earthquake resistance, suggesting high-status construction. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
    "id": "BDB2DcM3w14",
@@ -78,56 +77,59 @@
    "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "The Jerusalem Post",
-   "url": "https://www.jpost.com/archaeology/article-916456",
-   "headline": "Ancient cemetery with gold artifacts, ornate coffins unearthed in northern Egypt",
-   "published": "2026-11-29 10:28 UTC"
+   "name": "Live Science",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
+   "headline": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
+   "published": "2026-12-01 18:44 UTC"
   },
-  "duration_s": 58.2,
-  "size_mb": 50.0,
+  "duration_s": 47.9,
+  "size_mb": 34.4,
   "voice": "kokoro-narrator",
   "credits": [
    {
-    "credit": "Photo: Rowlandson, Thomas, 1756-1827 / Public domain / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Modern_antiques_-_DPLA_-_5d177ebc3f48303dab294fc9ad10eb87.jpg"
+    "credit": "Photo: Carole Raddato from Frankfurt, Germany / CC BY-SA 2.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Statuette_of_Alexander_wearing_the_aegis_1st_century_BC,_discovered_in_Alexandria_(Egypt),_Louvre_Museum_(7463008906).jpg"
    },
    {
-    "credit": "Photo: Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Coffins_(28463764650).jpg"
+    "credit": "Photo: isawnyu / CC BY 2.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Chatby_Tombs_at_Alexandria_(VII).jpg"
    },
    {
-    "credit": "Photo: Wikimedia Commons / CC0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Mummified_animal_remains_-_Museo_Egizio,_Turin_P_6125_15_p01.jpg"
+    "credit": "Photo: User:AlbertHerring / CC BY 3.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Pier_1_Imports_building,_Alexandria,_VA.jpg"
    },
    {
-    "credit": "Photo: Karen Green / CC BY-SA 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_Horus_sphinx_and_Nekhbet.jpg"
+    "credit": "Photo: Joe Mabel / Public domain / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Five_Ptolemaic-era_Egyptian_coins_-_Museu_Egipci_de_Barcelona_01.jpg"
+   },
+   {
+    "credit": "Photo: Drhmmh / CC BY-SA 3.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Alexandria_the_Great.jpg"
    }
   ],
   "visuals": [
-   "ai",
    "photo",
    "photo",
    "photo",
    "photo",
    "photo",
    "photo",
-   "photo"
+   "ai"
   ],
-  "fact_check": [
-   "claims 'changes our view of Ptolemaic burial practices' – article does not state this or imply a shift in understanding; it only says it's the first such discovery at the site",
-   "states 'it spans Late Period to early Roman times' – article says the cemetery spans Late Ptolemaic and early Roman periods, but does not confirm it spans the entire Late Period to early Roman times; the timeline is more specific and limited to Ptolemaic and early Roman",
-   "claims 'many shattered by looting' – article says 'some had been completely shattered as a result of looting, vandalism, and quarrying' – 'many' is not supported; 'some' is the only supported quantity",
-   "claims 'Coffins show human faces, some with caricatured features, others anthropoid' – this is supported, but only in context of pottery coffin remains, not all coffins; the narration generalizes without qualification",
-   "claims 'Remains show traces of mummification, resins, and painted cartonnage in red, blue, gold' – supported, but only for some burials; narration presents as general fact without hedging"
-  ],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261130-r35/AncientMachines-Short-20261130.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261130-r35",
+  "fact_check": [],
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261202-r36/AncientMachines-Short-20261202.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261202-r36",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261130.mp4",
+  "file": "AncientMachines-Short-20261202.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-02",
+   "title": "Alexander's Sema Found in Alexandria #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261202-r36",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261202-r36/AncientMachines-Short-20261202.mp4"
+  },
   {
    "date": "2026-11-30",
    "title": "Teranothis: Cemetery With Gold Coffins Found #Shorts",
@@ -205,12 +207,6 @@
    "title": "Pompeii Closet: Personal Belongings Found Unmoved #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261118-r23",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261118-r23/AncientMachines-Short-20261118.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Thinkers of Cernavodă: Seated Figurines 7,000 #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261117-r22",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261117-r22/AncientMachines-Short-20261117.mp4"
   }
  ],
  "llm_calls": 4,
