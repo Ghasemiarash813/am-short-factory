@@ -1,75 +1,75 @@
 {
- "date": "2026-12-02",
- "generated_at_utc": "2026-12-01 20:53 UTC",
- "generated_at_tehran": "2026-12-02 00:23",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/46742443364",
+ "date": "2026-12-03",
+ "generated_at_utc": "2026-12-03 02:01 UTC",
+ "generated_at_tehran": "2026-12-03 05:31",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/47016111141",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
+   "title": "Ajax was a legendary Trojan war hero — have archaeologists found his tomb?",
    "source": "Live Science",
-   "link": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
-   "published": "2026-12-01 18:44 UTC",
-   "age_h": 2.1,
+   "link": "https://www.livescience.com/archaeology/ajax-was-a-legendary-trojan-war-hero-have-archaeologists-found-his-tomb",
+   "published": "2026-12-01 12:00 UTC",
+   "age_h": 38.0,
    "score": 95,
-   "why": "New claim of Alexander the Great's tomb in Alexandria with credible source and 'shouldn't exist' tension",
-   "searchable_name": "Alexander the Great tomb Alexandria"
+   "why": "Ancient tomb site in Turkey linked to legendary Trojan hero Ajax; rare, high-impact discovery with real archaeological potential.",
+   "searchable_name": "Ajax tomb Turkey"
   },
   {
-   "title": "Ancient Indonesians pulled out healthy teeth to 'show their identity,' 3,700-year-old skeletons reveal",
-   "source": "Live Science",
-   "link": "https://www.livescience.com/archaeology/ancient-indonesians-pulled-out-healthy-teeth-to-show-their-identity-3-700-year-old-skeletons-reveal",
-   "published": "2026-12-01 15:56 UTC",
-   "age_h": 4.9,
-   "score": 88,
-   "why": "Ancient Indonesians extracted teeth for status—unexpected human behavior in prehistoric society",
-   "searchable_name": "3700-year-old tooth extraction Indonesia"
+   "title": "3,800-Year-Old Phaistos Disk’s Script May Have Been Designed to Conceal Sacred Texts",
+   "source": "Arkeonews",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWlyTDJWanpnaFlOOWhycXRrLThtM1JDYmdVeU1HNHE5aWlzdXJ0Qm9tTWVXaGktRUNhS0RkVkdteWNhVWc0cVhNYVdnZjkxY2pKTnIxN2R4amhuVHUycFRta1RUWjNTSGtzMkRqYmRWbnJDeEJBdUdJWjV1TVZlTHhWNzVXNmJUb3JCZUVHZmptNWhfV2hLWl9sejQ1eVJCaW5PdDYtVVM?oc=5",
+   "published": "2026-12-02 22:43 UTC",
+   "age_h": 3.3,
+   "score": 90,
+   "why": "Phaistos Disk's script may have concealed sacred texts—major mystery in ancient technology and undeciphered writing.",
+   "searchable_name": "Phaistos Disk script"
   },
   {
-   "title": "Life-sized, 1,800-year-old woman statue unearthed in Antalya's Perge ancient city",
-   "source": "Bianet",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2kwMXZ0bTI1RnFVZjJiV1lsZkIyT1pFNkhCWEZmX1JubHpDSnFFaEJlSTREWFRQWmhva3JkUUY1UjFzRTRpREMtNlVwOHNQR2RoS3JHZDBUYjdENkhid21Db3hXcEVnejlId1hfQV9nVWNTSXUxX2pPVHhXTTJQc3E4ckJtcG1ZZnJsVklyRXpKX0pnZVBkYkUxUzNjUklVUmpjSkI4TWRvUUduMUxXVWxB?oc=5",
-   "published": "2026-12-01 11:52 UTC",
-   "age_h": 9.0,
-   "score": 82,
-   "why": "Life-sized 1,800-year-old woman statue found in Antalya's Perge—rare, visual, and unexpected",
-   "searchable_name": "1800-year-old woman statue Perge"
+   "title": "Submerged prehistoric structure stretches 150 metres off Croatian coast",
+   "source": "HeritageDaily",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUtQQ2l2cVZwcWhtNGZ0ZFR5OVNETFBDWTROMW0xS0gyN0NiZ01lakxkam5ZOEhBcFFhcFNzamExZ2RHZFlIT2o0dm1Pbng4OHZZa1FrQmJyNHNKTU5KRE9vN1pxdlp4Z3hySldLRUo2TWFybVB6UFRYNnYxRTNqX2F0ZmpYd1oyX2lLNzE3TUpJSUVpbGZLRFRZcmFYeC1HdXA5b3JFajh3UkNudnVVR05sSFJQOVk?oc=5",
+   "published": "2026-12-02 22:08 UTC",
+   "age_h": 3.9,
+   "score": 85,
+   "why": "Submerged 150m prehistoric structure off Croatia—unexpected, visually striking, and scientifically significant.",
+   "searchable_name": "Submerged structure Croatia"
   }
  ],
  "short": {
-  "title": "Alexander's Sema Found in Alexandria #Shorts",
-  "title_plain": "Alexander's Sema Found in Alexandria",
-  "hook": "A 2,200-year-old royal burial complex in Alexandria may be Alexander the Great's Sema.",
+  "title": "Ajax's Tomb Near Troy Found? #Shorts",
+  "title_plain": "Ajax's Tomb Near Troy Found?",
+  "hook": "A mound near Troy may be linked to Ajax's legend",
   "overlay": [
-   "SEMA COMPLEX",
-   "BUILT FOR ALEXANDER?"
+   "TOMB OF AJAX",
+   "UNDERWATER MOUND"
   ],
   "script": [
-   "A 2,200-year-old royal burial complex in Alexandria may be Alexander the Great's Sema.",
-   "Historical accounts say his body was transported to Alexandria and buried there.",
-   "The structure is 135 by 122 feet, with iron clamps suggesting earthquake resistance.",
-   "An empty chamber, framed by parallel masonry, suggests a central burial space.",
-   "Coins from Ptolemy IV Philopator's reign link the site to royal construction records.",
-   "A 2009 statue in the gardens may depict Alexander the Great.",
-   "But experts question if it matches known features of a pyramid-shaped mausoleum?",
+   "A mound near Troy may be linked to Ajax's legend",
+   "Archaeologists found green clay and stone rows to stabilize it",
+   "Strabo and Pausanias wrote it was near Rhoiteion, damaged by sea",
+   "No bones or inscriptions — only pottery from the end of the Bronze Age",
+   "The site was partially submerged after storms in 2024",
+   "Ancient texts suggest it was viewed as a monument",
+   "Was this mound built to honor a warrior or just a sacred site?",
    "Tap the link below for the full case file."
   ],
-  "description": "A large stone structure in Alexandria, Egypt, may be part of the ancient Sema burial complex linked to Alexander the Great. The site, 135 by 122 feet, was built during Ptolemy IV Philopator's reign and contains an empty chamber framed by parallel masonry. Historical texts suggest Alexander's body was moved to Alexandria and buried there. However, experts question whether the structure matches known features of a royal mausoleum with a pyramid roof. The claim is still debated, and no human remains have been found. Source: Live Science, https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Carole Raddato from Frankfurt, Germany / CC BY-SA 2.0 / Wikimedia Commons; isawnyu / CC BY 2.0 / Wikimedia Commons; User:AlbertHerring / CC BY 3.0 / Wikimedia Commons; Joe Mabel / Public domain / Wikimedia Commons; Drhmmh / CC BY-SA 3.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #alexandria #shorts #Shorts",
+  "description": "A partly submerged mound near Troy, known as Işıldaktepe Altı, has been linked to the legendary tomb of Ajax. Ancient texts by Strabo and Pausanias mention a tomb near Rhoiteion, matching the site's location. The mound contains no human remains or inscriptions, only Bronze Age pottery. Experts note the site may reflect ancient reverence for Trojan heroes, but no evidence confirms Ajax existed or was buried here. Source: Live Science, https://www.livescience.com/archaeology/ajax-was-a-legendary-trojan-war-hero-have-archaeologists-found-his-tomb\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Edward Daniel Clarke / Public domain / Wikimedia Commons; Matthew Chadwick / CC BY-SA 2.0 / Wikimedia Commons; Willard, Emma Woodbridge, William C. / Public domain / Wikimedia Commons; Zde / CC BY-SA 4.0 / Wikimedia Commons; NASA Earth Observatory images by Lauren  / Public domain / Wikimedia Commons; [●] wim goedhart from Netherlands / CC BY 2.0 / Wikimedia Commons; Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / Wikimedia Commons\n#archaeology #troy #shorts #Shorts",
   "tags": [
-   "ancient egypt",
-   "alexandria",
-   "sema complex",
-   "alexander the great",
-   "ptolemy iv",
-   "archaeological discovery",
-   "egyptian tombs",
-   "ancient burial",
-   "ptolemaic dynasty",
-   "alexandria archaeology"
+   "ancient troy",
+   "ajax tomb",
+   "turkey archaeology",
+   "bronze age",
+   "trojan war",
+   "ancient tombs",
+   "legendary heroes",
+   "tumulus",
+   "troy museum",
+   "strabo geography"
   ],
-  "tags_csv": "ancient egypt, alexandria, sema complex, alexander the great, ptolemy iv, archaeological discovery, egyptian tombs, ancient burial, ptolemaic dynasty, alexandria archaeology",
-  "pinned_comment": "Was the Sema built for Alexander the Great, or for Ptolemy IV's ancestors? The structure dates to Ptolemy IV's reign and includes iron clamps for earthquake resistance, suggesting high-status construction. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "tags_csv": "ancient troy, ajax tomb, turkey archaeology, bronze age, trojan war, ancient tombs, legendary heroes, tumulus, troy museum, strabo geography",
+  "pinned_comment": "Was this mound built for Ajax, or just a sacred site? The site has no bones or inscriptions linking it to the hero. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
    "id": "BDB2DcM3w14",
@@ -78,33 +78,41 @@
   },
   "source": {
    "name": "Live Science",
-   "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
-   "headline": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
-   "published": "2026-12-01 18:44 UTC"
+   "url": "https://www.livescience.com/archaeology/ajax-was-a-legendary-trojan-war-hero-have-archaeologists-found-his-tomb",
+   "headline": "Ajax was a legendary Trojan war hero — have archaeologists found his tomb?",
+   "published": "2026-12-01 12:00 UTC"
   },
-  "duration_s": 47.9,
-  "size_mb": 34.4,
+  "duration_s": 33.8,
+  "size_mb": 31.7,
   "voice": "kokoro-narrator",
   "credits": [
    {
-    "credit": "Photo: Carole Raddato from Frankfurt, Germany / CC BY-SA 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Statuette_of_Alexander_wearing_the_aegis_1st_century_BC,_discovered_in_Alexandria_(Egypt),_Louvre_Museum_(7463008906).jpg"
+    "credit": "Photo: Edward Daniel Clarke / Public domain / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Aianteum,_or_Tomb_of_Ajax_-_Clarke_Edward_Daniel_-_1824.jpg"
    },
    {
-    "credit": "Photo: isawnyu / CC BY 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Chatby_Tombs_at_Alexandria_(VII).jpg"
+    "credit": "Photo: Matthew Chadwick / CC BY-SA 2.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Tumulus_-_geograph.org.uk_-_6022593.jpg"
    },
    {
-    "credit": "Photo: User:AlbertHerring / CC BY 3.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Old_Pier_1_Imports_building,_Alexandria,_VA.jpg"
+    "credit": "Photo: Willard, Emma Woodbridge, William C. / Public domain / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Ancient_World_According_to_Strabo._(Accompany)_Ancient_Geography,_As_Connected_With_Chronology,_And_Preparatory_to_the_Study_(IA_dr_the-ancient-world-according-to-strabo-accompany-ancient-geography-as-co-4372007).jpg"
    },
    {
-    "credit": "Photo: Joe Mabel / Public domain / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Five_Ptolemaic-era_Egyptian_coins_-_Museu_Egipci_de_Barcelona_01.jpg"
+    "credit": "Photo: Zde / CC BY-SA 4.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Cycladic_pottery,_mostly_Late_Bronze_Age,_AM_Ios,_248137.jpg"
    },
    {
-    "credit": "Photo: Drhmmh / CC BY-SA 3.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Alexandria_the_Great.jpg"
+    "credit": "Photo: NASA Earth Observatory images by Lauren  / Public domain / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Sand,_Stone,_and_Sea_Life_at_Dry_Tortugas_(154213).jpg"
+   },
+   {
+    "credit": "Photo: [●] wim goedhart from Netherlands / CC BY 2.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Burial_Mound_(Explore)_-_Flickr_-_wigo18a.jpg"
+   },
+   {
+    "credit": "Photo: Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_Just_West_of_Mount_Sterling,_Kentucky_(14518359853).jpg"
    }
   ],
   "visuals": [
@@ -114,16 +122,27 @@
    "photo",
    "photo",
    "photo",
-   "ai"
+   "photo"
   ],
-  "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261202-r36/AncientMachines-Short-20261202.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261202-r36",
+  "fact_check": [
+   "A 3,200-year-old mound near Troy may be Ajax's tomb",
+   "The site was partially submerged after 2024 storms",
+   "No bones or inscriptions — only pottery from the Bronze Age",
+   "Ancient texts suggest it was revered as a sacred monument"
+  ],
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261203-r37/AncientMachines-Short-20261203.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261203-r37",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261202.mp4",
+  "file": "AncientMachines-Short-20261203.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-03",
+   "title": "Ajax's Tomb Near Troy Found? #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261203-r37",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261203-r37/AncientMachines-Short-20261203.mp4"
+  },
   {
    "date": "2026-12-02",
    "title": "Alexander's Sema Found in Alexandria #Shorts",
@@ -201,12 +220,6 @@
    "title": "Xiongnu Tomb: Roman Glass in Mongolia? #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261119-r24",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261119-r24/AncientMachines-Short-20261119.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "title": "Pompeii Closet: Personal Belongings Found Unmoved #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261118-r23",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261118-r23/AncientMachines-Short-20261118.mp4"
   }
  ],
  "llm_calls": 4,
