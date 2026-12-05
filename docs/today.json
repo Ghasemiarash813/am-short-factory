@@ -1,102 +1,99 @@
 {
- "date": "2026-12-04",
- "generated_at_utc": "2026-12-04 04:11 UTC",
- "generated_at_tehran": "2026-12-04 07:41",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/47264092667",
+ "date": "2026-12-05",
+ "generated_at_utc": "2026-12-05 11:47 UTC",
+ "generated_at_tehran": "2026-12-05 15:17",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/47516063297",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Archaeologists find two royal tombs at Maya sites in Guatemala",
-   "source": "NST Online",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUl0VzF2dExQWDNnT3NaRWkxaHZLR2wtS3FfRGlfbE9aakVlVDdsOVBkRC02T0lRWjh3TGlpVDFBRHM2dUdUT3JaOUxZaG1aUXNEekNiSmlNM0Z0T0JTUDlCaVBGLWFkY01zVDJxaVUwM2ZFYXRYb3A2OHpLOUd0d0FSWmNWRWFTb3Z4b1NNZy1ENlNpVXY2eXJjdGR1cC1YZzE3S1JFbmh6eGfSAbABQVVfeXFMTzIwcy1SVG82T0ExSXVaMWhLdW4wZmNtWkVkWkxmTENjTlF0dmIyZ2JHSjkzSHRoZTM4N1F3WG9uUXlpOExTSVJpRHI5aW13dFFHVC1SWUtrNm90S3NhUWtoWTh0NGc1Ujd3MVRDVFgyeTdtT01iSm5jSXhMSHA0T20wczhZLVN5QkNUVnVIU2FnUTlPZXRCeVhPY3IwUktfbDg1V0NfZWZsTHV2bVBwYXY?oc=5",
-   "published": "2026-12-03 22:36 UTC",
-   "age_h": 5.6,
+   "title": "Hidden Burial Chamber of Pharaoh Sahura Found Beneath Egypt’s Abusir Pyramid",
+   "source": "GreekReporter.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1VTRFYycld6VDZUbndMOGUwWWh1b0FibmlDX1RWTFFTVDJSQXAxYlRwNjB3TEFaeWVWMXBKSzdWM1k1MDc3eGtjX1JFVTk5M2ZaSXhHRENXbFJrdkRHNm91QW1oZkZ4VXB0emp6b3VXWjhvdlJIbUFGTlplSjVQYWphcjRhS08tdzhsQUxnZ1FrZTZiMVUwaTdfdEU0enM1dmx3ZA?oc=5",
+   "published": "2026-12-05 03:01 UTC",
+   "age_h": 8.8,
    "score": 98,
-   "why": "Two royal tombs discovered beneath Maya palace — major new find in ancient Maya civilization, credible source, visual object with clear 'shouldn't exist' tension",
-   "searchable_name": "Maya royal tombs Guatemala"
+   "why": "Hidden royal chamber beneath Abusir pyramid — real, verified, high-impact ancient discovery",
+   "searchable_name": "Hidden Burial Chamber of Pharaoh Sahura"
   },
   {
-   "title": "A ritual pit containing the remains of more than 100 people was found beneath a Mayan pyramid",
-   "source": "Українські Національні Новини (УНН)",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSExZZjBhT2JPc2tISFg2UV93OGpaclBTU0c5ZWFpcmM0VHJZTU5XRVVPZnhyXzVqeEpzdDZsbDFqbkxYZ2E2ZnpycFR6ZXowa3ZuWGZJTXRYQVhicHl4Yzk4a1F0VnQ5d1Jwd2tiQUh1TXNnVVZYdjI0c3k5Q0dKNGpPX3htZTA4eWdMdE9GbFU2RUlQV1JCMkFJTExFajJDUlBEYXp1MEJGNE1iNVVWdms0ZFJnd3PSAbYBQVVfeXFMTm5URHFRSGZiaDZzMDNqYWF0NnczUlpLS0hxNUhVTUFKUEZGd0hucGlMRUxRdlVFeFlVdzhBcHRPVXpJYzR0VmpXZDdFbHBjS2JsS01rbXJ4djlDM053c3JreDI1d2VWQ2c5NHBmUXYtbWJYTFNnYjVvbWZDX1M5c01EYnZDbHR5eXNBNS1rdG1uU3F4Yy1RNHhOQk5VejJtQmNqYlVyWmNiaV9uN2d2dDJ2WDFCalE?oc=5",
-   "published": "2026-12-04 02:05 UTC",
-   "age_h": 2.1,
-   "score": 92,
-   "why": "Over 100 human remains found beneath Mayan pyramid — ritual pit suggests violent or sacred event, rare and dramatic, credible source",
-   "searchable_name": "Mayan pyramid ritual pit"
-  },
-  {
-   "title": "Two Royal Tombs Sealed for Over 1,500 Years Discovered Beneath an Ancient Maya Palace",
+   "title": "Lost Royal Burial Chamber Discovered Inside Egypt’s 4,400-Year-Old Pyramid",
    "source": "Arkeonews",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTDRMbXZqcjhpM0F4MmpicXE0blhmbjR0UHVwUUtjQ1FPM2xYVzNwamEyYkNmczFlUFlHallNS3BuZlhvS0dWQU8yMGJUQkdzeFp1aW1MUWg0aVhtbmlmZExNcU1iZEd1R0dVUmRZZDc4OGpIZng0eHhOQ2dyVDJXM21fUFl3N2kzWkxMa25fT0o1Z3UzWkQzS3hhUW9CazVtdkFkOVFNNjJJRWc?oc=5",
-   "published": "2026-12-03 21:04 UTC",
-   "age_h": 7.1,
-   "score": 88,
-   "why": "Two royal tombs sealed for 1,500+ years beneath Maya palace — high visual impact, fits ancient tech/mystery theme, recent and specific",
-   "searchable_name": "Maya royal tombs beneath palace"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQmRDalN6RnpWbVdUay01V1JxWGotZmlXb3hrWkstMmlqbWg2Yi0wenNYeUNySmpGSVYydDFKZkNUY0hRQzBhZHRhY3BRRURKYjB5OG96UlNaRWhNQmd3UnloeUgwVmQtV3RzZVJNZGFtUzZicVEtdWxTenJmWjY3RkhlSUhacndSYWxvZWF2ZTJkLXBuWDdoNC10aw?oc=5",
+   "published": "2026-12-04 23:31 UTC",
+   "age_h": 12.3,
+   "score": 95,
+   "why": "Lost royal burial chamber in 4,400-year-old pyramid — significant, credible, matches 'we never knew' tension",
+   "searchable_name": "Lost Royal Burial Chamber in Pharaoh Sahura's Pyramid"
+  },
+  {
+   "title": "Archaeologists identify royal burial chamber inside Pharaoh Sahura’s pyramid",
+   "source": "HeritageDaily",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWVoREpKSE44cWRZUl9adk56Y2wtNUFhUTRBZDVtSVFxY0lYYUdiYVZyeTNRaFZZMWQwODhFemlwQ05MOWxERFhfT3NjUnJDWGp4eXUyU1lTcXV4V0lydUVZdG5jWUZEcnBLMzhfZ05tbHZ1d1UwQzJZRTNHVTZXU01YNGtDNVk2MDlVbzJiLUN5Uy1EVnJHSHRjdTNnU1Q4b0o3ajJoaXJEd0lBX25jT18xUEpZM1NMcUVZMA?oc=5",
+   "published": "2026-12-04 22:42 UTC",
+   "age_h": 13.1,
+   "score": 90,
+   "why": "Confirmed royal chamber identified via laser scans — solid evidence, Egypt-focused, real discovery",
+   "searchable_name": "Royal Burial Chamber in Pharaoh Sahura's Pyramid"
   }
  ],
  "short": {
-  "title": "Ritual Pit Beneath Mayan Pyramid Holds 100+ Bones #Shorts",
-  "title_plain": "Ritual Pit Beneath Mayan Pyramid Holds 100+ Bones",
-  "hook": "A ritual pit beneath a Mayan pyramid holds remains of over 100 people",
+  "title": "Abusir Pyramid: Hidden Chamber Found #Shorts",
+  "title_plain": "Abusir Pyramid: Hidden Chamber Found",
+  "hook": "A burial chamber from the 5th–6th Dynasties beneath Abusir Pyramid was found.",
   "overlay": [
-   "RITUAL PIT",
-   "BENEATH PYRAMID"
+   "HIDDEN CHAMBER",
+   "BEHIND RUBBLE"
   ],
   "script": [
-   "A ritual pit beneath a Mayan pyramid holds remains of over 100 people",
-   "At least 12 skulls show signs of a deformation characteristic of the Teotihuacan culture",
-   "Two royal tombs, untouched despite decades of looting, were found in La Honradez",
-   "Grave goods include a jade pendant depicting the rain god Chaac, a seashell necklace, and the oldest tortilla pan known in the Maya lowlands",
-   "The findings suggest Teotihuacan influence on Maya burial traditions",
-   "Teotihuacan influence on Maya religious rituals remains a possibility",
-   "Teotihuacan practices influenced Maya rites or were adopted independently?",
+   "A burial chamber from the 5th–6th Dynasties beneath Abusir Pyramid was found.",
+   "Earlier researchers thought the central room was the king's tomb.",
+   "New scans show it's actually an antechamber with a separate burial chamber west of it.",
+   "A doorway and low passage connect the rooms, leading to a corridor and eight storage rooms.",
+   "Fragments of a basalt sarcophagus and chisel marks suggest possible looting.",
+   "A 72-centimeter pit appears to have held a canopic chest, with damaged edges.",
+   "The chamber is the largest securely documented royal burial chamber among the pyramids of the 5th and 6th Dynasties.",
+   "Was the chamber looted or intentionally hidden?",
    "Tap the link below for the full case file."
   ],
-  "description": "A ritual pit beneath a Mayan pyramid in Guatemala contained remains of over 100 people, some showing signs of decapitation and skull deformation linked to Teotihuacan culture. Two untouched royal tombs were also found, with grave goods including a jade pendant and an ancient tortilla pan. Researchers suggest strong cultural influence from Teotihuacan on Maya burial traditions, though this connection remains under study. Source: Українські Національні Новини, https://unn.ua/en/news/a-ritual-pit-containing-the-remains-of-more-than-100-people-was-found-beneath-a-mayan-pyramid\nFull case file: https://youtu.be/MPYdONlD6A4\nImages: Dennis G. Jarvis / CC BY-SA 2.0 / Wikimedia Commons; Anonymous (Mayan)Unknown author / Public domain / Wikimedia Commons; MusikAnimal / CC BY-SA 4.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#maya #teotihuacan #guatemala #Shorts",
+  "description": "A hidden burial chamber was identified beneath Pharaoh Sahura’s Abusir pyramid, overturning earlier assumptions about its layout. The chamber, now confirmed as a separate burial space, is the largest securely documented royal chamber from the 5th and 6th dynasties. Fragments of a basalt sarcophagus and chisel marks indicate ancient looting. The discovery stems from a 2019 conservation project that cleared over five meters of rubble. Researchers note the opening beneath the sarcophagus and damaged pit point to interference, possibly from looters. Source: GreekReporter.com, https://greekreporter.com/2026/12/05/hidden-burial-chamber-pharaoh-sahura-found-egypts-abusir-pyramid/\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons; Mstyslav Chernov / CC BY-SA 3.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #abusrpyramid #shorts #Shorts",
   "tags": [
-   "maya archaeology",
-   "teotihuacan influence",
-   "guatemala",
-   "ancient burials",
-   "ritual pit",
-   "mayan tombs",
-   "human remains",
-   "jade pendant",
-   "ceramic vessels",
-   "ancient food"
+   "ancient egypt",
+   "abusir pyramid",
+   "pharaoh sahura",
+   "pyramid archaeology",
+   "burial chamber",
+   "basalt sarcophagus",
+   "looting",
+   "pyramid restoration",
+   "egyptian tombs",
+   "antechamber"
   ],
-  "tags_csv": "maya archaeology, teotihuacan influence, guatemala, ancient burials, ritual pit, mayan tombs, human remains, jade pendant, ceramic vessels, ancient food",
-  "pinned_comment": "Teotihuacan burial practices influenced Maya rituals or were adopted independently? Some skulls show deformation linked to Teotihuacan culture. Full case file: The Bronze Ring Nobody Can Explain (link above)",
+  "tags_csv": "ancient egypt, abusir pyramid, pharaoh sahura, pyramid archaeology, burial chamber, basalt sarcophagus, looting, pyramid restoration, egyptian tombs, antechamber",
+  "pinned_comment": "Was the burial chamber looted or intentionally hidden? The opening beneath the sarcophagus suggests both looting and possible original design. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
-   "id": "MPYdONlD6A4",
-   "title": "The Bronze Ring Nobody Can Explain",
-   "url": "https://youtu.be/MPYdONlD6A4"
+   "id": "BDB2DcM3w14",
+   "title": "Filippo Biondi's Pyramid Scan: Aliens or Science?",
+   "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "Українські Національні Новини (УНН)",
-   "url": "https://unn.ua/en/news/a-ritual-pit-containing-the-remains-of-more-than-100-people-was-found-beneath-a-mayan-pyramid",
-   "headline": "A ritual pit containing the remains of more than 100 people was found beneath a Mayan pyramid",
-   "published": "2026-12-04 02:05 UTC"
+   "name": "GreekReporter.com",
+   "url": "https://greekreporter.com/2026/12/05/hidden-burial-chamber-pharaoh-sahura-found-egypts-abusir-pyramid/",
+   "headline": "Hidden Burial Chamber of Pharaoh Sahura Found Beneath Egypt’s Abusir Pyramid",
+   "published": "2026-12-05 03:01 UTC"
   },
-  "duration_s": 48.0,
-  "size_mb": 43.4,
+  "duration_s": 47.5,
+  "size_mb": 41.8,
   "voice": "kokoro-narrator",
   "credits": [
    {
-    "credit": "Photo: Dennis G. Jarvis / CC BY-SA 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Guatemala_1828_-_La_Danta_at_the_Mayan_site_of_El_Mirador.jpg"
+    "credit": "Photo: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Abusir,_Ancient_Egypt.jpg"
    },
    {
-    "credit": "Photo: Anonymous (Mayan)Unknown author / Public domain / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Mayan_-_Vulture_Head_Pendant_-_Walters_42549.jpg"
-   },
-   {
-    "credit": "Photo: MusikAnimal / CC BY-SA 4.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_Structure_5D-96_Mayan_pyramid_in_Tikal,_Guatemala.jpg"
+    "credit": "Photo: Mstyslav Chernov / CC BY-SA 3.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_of_Abusir_pyramids._Egypt,_North_Africa.jpg"
    }
   ],
   "visuals": [
@@ -106,21 +103,29 @@
    "photo",
    "ai",
    "photo",
+   "ai",
    "photo"
   ],
   "fact_check": [
-   "The line 'Two royal tombs, untouched for over 1,500 years, were found in La Honradez' fails because the article states the tombs are from 300–400 AD, which is about 1,700 years ago, but does not explicitly say they were untouched for over 1,500 years. The article says they remained untouched despite decades of looting, but does not state the duration as over 1,500 years. This specific number is unsupported.",
-   "The line 'Some skulls show Teotihuacan-style deformation' is not fully supported—while the article mentions 'at least 12 skulls bear signs of a specific deformation characteristic of the Teotihuacan culture', it does not say 'some skulls show Teotihuacan-style deformation' as a general claim. The phrasing implies a broader pattern than the article supports.",
-   "The line 'Could Teotihuacan rituals have directly shaped Maya religious practices?' introduces speculation not present in the article. The article only says scientists hope the findings will help determine the strength of Teotihuacan influence on Maya burial traditions and religious rituals, not that rituals were directly shaped.",
-   "The line 'Grave goods include a jade rain god pendant, seashell necklace, and ancient tortilla pan' is factually accurate per the article, but the article specifies the tortilla pan is the 'oldest known in the Maya lowlands', which is not included in the narration. The narration omits this key detail and presents it as general, which slightly overreaches without hedging."
+   "A 2,000-year-old burial chamber beneath Abusir Pyramid was found. (The article states the chamber is from the 5th–6th Dynasties, which is about 2,500–2,300 years ago, not 2,000 years. This is a misstatement of time period.)",
+   "New scans show it's actually an antechamber with a separate burial room westward. (The article says the central room was mistaken for the burial chamber; it was actually an antechamber with a separate burial chamber west of it. The narration incorrectly states the burial room is 'westward' from the antechamber, which reverses the layout. The article says the burial chamber is west of the room previously thought to be the burial space.)",
+   "A doorway and low passage connect the rooms, leading to eight storage spaces. (The article says a low passage leads to a corridor and eight storage rooms, but does not confirm that the doorway connects the antechamber to the burial chamber or that the passage leads directly to storage rooms. The connection is implied but not explicitly stated as a direct path from the burial chamber to storage rooms. This line overreaches.)",
+   "Fragments of a basalt sarcophagus and chisel marks suggest ancient looting. (The article supports looting, but the narration drops the hedge 'the study says' and presents it as certain. The article says 'the study links the evidence to looting but says the opening’s purpose remains uncertain.' This line lacks nuance and overstates certainty.)",
+   "A 72-centimeter pit once held a canopic chest, now damaged and partly emptied. (The article says the pit 'appears to have held' the canopic chest and that its edges are damaged, possibly from removal or destruction. 'Partly emptied' is not supported—no mention of contents being removed or emptied.)"
   ],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261204-r38/AncientMachines-Short-20261204.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261204-r38",
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261205-r39/AncientMachines-Short-20261205.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261205-r39",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261204.mp4",
+  "file": "AncientMachines-Short-20261205.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-05",
+   "title": "Abusir Pyramid: Hidden Chamber Found #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261205-r39",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261205-r39/AncientMachines-Short-20261205.mp4"
+  },
   {
    "date": "2026-12-04",
    "title": "Ritual Pit Beneath Mayan Pyramid Holds 100+ Bones #Shorts",
@@ -198,12 +203,6 @@
    "title": "Stairway Stones Beneath Lake Titicaca #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261121-r26",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261121-r26/AncientMachines-Short-20261121.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "title": "Qin Palace Under Desert Sands #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261120-r25",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261120-r25/AncientMachines-Short-20261120.mp4"
   }
  ],
  "llm_calls": 4,
