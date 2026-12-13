@@ -1,106 +1,111 @@
 {
- "date": "2026-12-12",
- "generated_at_utc": "2026-12-12 17:59 UTC",
- "generated_at_tehran": "2026-12-12 21:29",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/49007000743",
+ "date": "2026-12-13",
+ "generated_at_utc": "2026-12-13 17:26 UTC",
+ "generated_at_tehran": "2026-12-13 20:56",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/49140293567",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
-   "source": "Live Science",
-   "link": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-   "published": "2026-12-11 17:07 UTC",
-   "age_h": 24.9,
+   "title": "Egyptian-German team finds Pharaoh Sahure’s real burial chamber",
+   "source": "Euronews",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejk2R0VXYXBwaWlwNnl6elM5UDFaX2N5WE5zYVl0UHNXZXZsTExkWmpZOF8tWjdXLXV2VFFhdWpWc2x0bDNSQ3BrclQyVnJrdXhfeWFfN0Z5S2lQZ1VJWkhlaFdSTzlMc1p6QkpieTdQdG5VWDhJMUNJbXJ2aW1BSUhKOVlweXpacnpxSGplWGNwWEh1eU5rSUVuUDR5b0MtWjdjeTNYSmp5UXVMejhZbm9fYmE3U2JZMEx3NEE0UC04bEJs?oc=5",
+   "published": "2026-12-13 11:25 UTC",
+   "age_h": 6.0,
    "score": 95,
-   "why": "Complete iron armor from 2,600 years ago in China's emperor's tomb — unprecedented, real, and challenges assumptions about early metallurgy",
-   "searchable_name": "China's oldest complete iron armor"
+   "why": "Real breakthrough: Egyptian-German team finds real burial chamber of Pharaoh Sahure, long-misidentified",
+   "searchable_name": "Pharaoh Sahure burial chamber"
   },
   {
-   "title": "Workers Laying Gas Pipes in Lima Found Two Graves Side by Side, Buried in Completely Different Ways, and Archaeologists Want to Know Why",
-   "source": "The Daily Galaxy",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbUs0SGdyVG9GVENxSmZwdUI2TzMwQTNlQnJWSFZYenVRblBpNTd3cklsWWwyU2xRMDBrT3NfUl9melRUcnJCTk5CdnY4X1RHYjV3Qk9kTjhKc1F0aTdNX2l6NFNBMTM0YXUxWjRwenFES29pb0ZFNWVB?oc=5",
-   "published": "2026-12-12 14:15 UTC",
-   "age_h": 3.7,
-   "score": 88,
-   "why": "Two graves buried differently in Lima — raises questions about ancient burial customs and social structure, visually striking and mysterious",
-   "searchable_name": "Lima graves side by side"
+   "title": "3,500-Year-Old Tomb of Ancient Egyptian Governor Found in Luxor",
+   "source": "CairoScene",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3ZIRTFhaHJqc0hPQXQwMmRVYjRzc2cyUE5jX1daMUNfU2dCNGtwUnJJc0NLSWpuTmVuVVZ2bmZBNHpNM0xYbS1zUEQ1bGhienVZNVRPRDFqbmNobkI2ZkowcnlWNDNCVXhYSVExMkRzeklid2p6YWpNeERpbHk3cFJQdHlSWHZPbEJrcERCdjdlUEdXd1E?oc=5",
+   "published": "2026-12-13 11:50 UTC",
+   "age_h": 5.6,
+   "score": 90,
+   "why": "Major new find: 3,500-year-old governor's tomb in Luxor with intact furnishings and historical significance",
+   "searchable_name": "3500-year-old Egyptian governor's tomb Luxor"
   },
   {
-   "title": "Egypt uncovers 3,500-year-old tomb of 17th Dynasty governor in Luxor - Ancient Egypt - Antiquities",
-   "source": "Ahram Online",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlNkE5akZFRG1LX1J5NFRYWTZhemVUMnNjd1BTeUZaMUVhT2loRm1ra2V0YWxwU3VXTnZGZElueXM0QWh1OThaU0dmQk9zQ2FOZy1yemV5cWk?oc=5",
-   "published": "2026-12-12 14:47 UTC",
-   "age_h": 3.2,
+   "title": "Vast Etruscan Sanctuary Unearthed With Intact Altars, Sacred Offerings, and Goddess Inscriptions",
+   "source": "Arkeonews",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmFxVld3T3ZFQUJhQUV0em93WFZ0MHFFVnFhWTFpcnQxbTVQc3J2eWNOY0JLemRobWt5QmJocEZpVnJrcVl5eWh2SVZjaG9nLXJ6djg4ek1md0Nfa1FBU1h6d01ScGQ0cWxWeUZEWTBZU1pBMUhYbnJncUhSOUtjY2pVLVE3RENkcHhKTjlOOVo1cXJrSFJ6VlZvS2YxYnlhN0lGM05ZbEV0ZllQQVZxSDNSSmU0ampo?oc=5",
+   "published": "2026-12-12 21:17 UTC",
+   "age_h": 20.2,
    "score": 85,
-   "why": "Intact 3,500-year-old tomb of 17th Dynasty governor near Hatshepsut temple — rare, well-documented, and visually compelling",
-   "searchable_name": "3500-year-old tomb of Egyptian governor in Luxor"
+   "why": "Vast intact Etruscan sanctuary with goddess inscriptions — rare and visually striking ancient site",
+   "searchable_name": "Etruscan sanctuary with goddess inscriptions"
   }
  ],
  "short": {
-  "title": "Iron Armor Near Terracotta Army Found #Shorts",
-  "title_plain": "Iron Armor Near Terracotta Army Found",
-  "hook": "Scientists just found a complete iron armor near the Terracotta Army — and it's from a lavish burial near the emperor's tomb.",
+  "title": "Sahure's Burial Chamber Found Hidden Behind Debris #Shorts",
+  "title_plain": "Sahure's Burial Chamber Found Hidden Behind Debris",
+  "hook": "A 4,500-year-old pyramid near Cairo has revealed Sahure’s real burial chamber.",
   "overlay": [
-   "IRON ARMOR",
-   "UNDER EMPIRE TOMB"
+   "REAL CHAMBER",
+   "BEHIND RUINS"
   ],
   "script": [
-   "Scientists just found a complete iron armor near the Terracotta Army — and it's from a lavish burial near the emperor's tomb.",
-   "The armor has 800 to 1,200 iron scales, arranged in an overlapping pattern, likely made by hand over a year or more.",
-   "X-rays and microscopes show metalworkers hammered thin sheets and may have used cinnabar and lacquer for decoration.",
-   "This rare find suggests elite Qin military craftsmanship — not what average soldiers wore in battle.",
-   "While the Terracotta Army holds bronze weapons, this tomb has iron swords and full iron armor — a stark contrast.",
-   "The armor survived because it was buried in a high-status tomb, not because it was battlefield equipment.",
-   "Iron armor for soldiers or elite only?",
+   "A 4,500-year-old pyramid near Cairo has revealed Sahure’s real burial chamber.",
+   "A room believed to be the tomb since 1837 was actually an antechamber.",
+   "The true chamber lies west, behind fallen stone and a 9-metre ceiling beam.",
+   "Two basalt sarcophagus fragments and a canopic chest pit were found.",
+   "Chisel marks and a hole suggest ancient looting damaged the chamber.",
+   "This chamber is the largest confirmed royal burial space from the Fifth and Sixth Dynasties.",
+   "The looting indicates deliberate damage to the burial chamber.",
+   "Was the sarcophagus broken by robbers or ritual practice?",
    "Tap the link below for the full case file."
   ],
-  "description": "A complete suit of iron armor was found in a tomb near Qin Shi Huang's mausoleum, containing 800 to 1,200 iron scales. The armor shows advanced craftsmanship, possibly made over a year, with possible cinnabar and lacquer finishes. Researchers note it reflects elite status, not standard military gear. The discovery raises questions about Qin military equipment beyond the Terracotta Army. Source: Live Science, https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb\nFull case file: https://youtu.be/MPYdONlD6A4\nImages: xiquinhosilva / CC BY 2.0 / Wikimedia Commons; (cc) Shashi Bellamkonda www.shashi.name / CC BY 2.0 / Wikimedia Commons; User:Bairuilong / CC BY-SA 3.0 / Wikimedia Commons; shankar s. from Dubai, united arab emira / CC BY 2.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientchina #terracottaarmy #archaeology #Shorts",
+  "description": "A 4,500-year-old burial chamber at Abusir was found behind rubble, overturning a 1837 belief. The chamber, now confirmed, is the largest of its kind from the Fifth Dynasty. Fragments of a basalt sarcophagus and a canopic chest pit were discovered. Evidence of ancient looting, including chisel marks and a hole, suggests deliberate damage. The discovery helps understand royal burial practices during Egypt’s Old Kingdom. Source: Euronews, https://www.euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-years\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons; William Vaughn Tupper Flickr uploader BP / Public domain / Wikimedia Commons; Geni / CC BY-SA 4.0 / Wikimedia Commons; Wikimedia Commons / CC0 / Wikimedia Commons; Mstyslav Chernov / CC BY-SA 3.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #egypt #Shorts",
   "tags": [
-   "ancient china",
-   "terracotta army",
-   "iron armor",
-   "qin dynasty",
-   "archaeology",
-   "ancient military",
-   "qin elite",
-   "mausoleum",
-   "ancient craftsmanship",
-   "qin tomb"
+   "ancient egypt",
+   "sahure",
+   "abusir",
+   "pharaoh burial",
+   "pyramid discovery",
+   "egypt archaeology",
+   "old kingdom",
+   "burial chamber",
+   "antechamber",
+   "looting"
   ],
-  "tags_csv": "ancient china, terracotta army, iron armor, qin dynasty, archaeology, ancient military, qin elite, mausoleum, ancient craftsmanship, qin tomb",
-  "pinned_comment": "Was iron armor worn by Qin soldiers or only elite members? The armor was made in a small workshop over a year and found in a high-status burial, suggesting elite use, not battlefield standard. Full case file: The Bronze Ring Nobody Can Explain (link above)",
-  "end_question": "Iron armor for soldiers or elite only?",
+  "tags_csv": "ancient egypt, sahure, abusir, pharaoh burial, pyramid discovery, egypt archaeology, old kingdom, burial chamber, antechamber, looting",
+  "pinned_comment": "Was the sarcophagus deliberately broken by tomb robbers or during a royal ceremony? The team found a hole beneath the sarcophagus and chisel marks, suggesting looting — but the exact reason remains unclear. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "end_question": "What do you think?",
   "related_video": {
-   "id": "MPYdONlD6A4",
-   "title": "The Bronze Ring Nobody Can Explain",
-   "url": "https://youtu.be/MPYdONlD6A4"
+   "id": "BDB2DcM3w14",
+   "title": "Filippo Biondi's Pyramid Scan: Aliens or Science?",
+   "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "Live Science",
-   "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-   "headline": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
-   "published": "2026-12-11 17:07 UTC"
+   "name": "Euronews",
+   "url": "https://www.euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-ye",
+   "headline": "Egyptian-German team finds Pharaoh Sahure’s real burial chamber",
+   "published": "2026-12-13 11:25 UTC"
   },
-  "duration_s": 55.5,
-  "size_mb": 27.3,
+  "duration_s": 47.3,
+  "size_mb": 35.7,
   "voice": "kokoro-narrator",
   "credits": [
    {
-    "credit": "Photo: xiquinhosilva / CC BY 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg"
+    "credit": "Photo: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Abusir,_Ancient_Egypt.jpg"
    },
    {
-    "credit": "Photo: (cc) Shashi Bellamkonda www.shashi.name / CC BY 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Terra_Cotta_Warriors,_Guardians_of_China%E2%80%99s_First_Emperor.jpg"
+    "credit": "Photo: William Vaughn Tupper Flickr uploader BP / Public domain / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Mummy_of_Seti_I_by_Boston_Public_Library.jpg"
    },
    {
-    "credit": "Photo: User:Bairuilong / CC BY-SA 3.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang_Mausoleum_(Terracotta_Army).png"
+    "credit": "Photo: Geni / CC BY-SA 4.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Papyrus_Mayer_B.JPG"
    },
    {
-    "credit": "Photo: shankar s. from Dubai, united arab emira / CC BY 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:My_first_glimpse_of_the_Terracotta_Warriors_(34878773883).jpg"
+    "credit": "Photo: Wikimedia Commons / CC0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_fragment_from_the_wall_of_a_mastaba,_limestone_-_Museo_Egizio,_Turin_S_1261_p01.jpg"
+   },
+   {
+    "credit": "Photo: Mstyslav Chernov / CC BY-SA 3.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_of_Abusir_pyramids._Egypt,_North_Africa.jpg"
    }
   ],
   "visuals": [
@@ -110,16 +115,28 @@
    "photo",
    "photo",
    "photo",
+   "photo",
    "photo"
   ],
-  "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261212-r46/AncientMachines-Short-20261212.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261212-r46",
+  "fact_check": [
+   "The line 'The true chamber lies west, behind fallen stone and a 9-metre ceiling beam.' states a specific measurement (9-metre ceiling beam) and a precise location ('behind fallen stone') that the article does not fully support. The article says a 9-metre beam was found, but it does not confirm it was directly behind the fallen stone or that the chamber lies 'behind' it in that way. The beam is described as hanging above the chamber, not as a barrier behind which the chamber lies.",
+   "The line 'Two basalt sarcophagus fragments and a canopic chest pit were found intact.' claims both fragments and the pit were 'intact', but the article says the sarcophagus was broken and overturned, and the chamber was looted. The pit is described as 'believed to have held' the chest, not found intact.",
+   "The line 'This chamber is the largest confirmed royal burial space from the Fifth Dynasty.' is factually accurate per the article, but the article says it is the largest of its kind confirmed from the Fifth and Sixth Dynasties, not just the Fifth. This line omits the Sixth Dynasty and overstates the claim.",
+   "The line 'Was the looting a royal oversight or a sign of growing tomb raiding risks?' introduces speculation and a question not supported by the article. The article states the looting was deliberate and damage was evident, but does not suggest it was 'a royal oversight' or 'growing risks'—these are interpretations not present in the source."
+  ],
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261213-r47/AncientMachines-Short-20261213.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261213-r47",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261212.mp4",
+  "file": "AncientMachines-Short-20261213.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-13",
+   "title": "Sahure's Burial Chamber Found Hidden Behind Debris #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261213-r47",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261213-r47/AncientMachines-Short-20261213.mp4"
+  },
   {
    "date": "2026-12-12",
    "title": "Iron Armor Near Terracotta Army Found #Shorts",
@@ -197,14 +214,8 @@
    "title": "Psachna Tomb: Royal or Just Large? #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261129-r34",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261129-r34/AncientMachines-Short-20261129.mp4"
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Alexandria's Royal Tomb Found Under City #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261128-r33",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261128-r33/AncientMachines-Short-20261128.mp4"
   }
  ],
- "llm_calls": 3,
+ "llm_calls": 4,
  "llm_errors": []
 }
