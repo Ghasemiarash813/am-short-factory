@@ -1,117 +1,121 @@
 {
- "date": "2026-12-18",
- "generated_at_utc": "2026-12-18 09:26 UTC",
- "generated_at_tehran": "2026-12-18 12:56",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/50265832194",
+ "date": "2026-12-19",
+ "generated_at_utc": "2026-12-19 09:04 UTC",
+ "generated_at_tehran": "2026-12-19 12:34",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/50468421455",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Babylonian Erra Epic: 120 previously unknown lines discovered",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
-   "published": "2026-12-16 16:40 UTC",
-   "age_h": 40.8,
-   "score": 98,
-   "why": "120 new lines of Babylonian Epic discovered via AI; shouldn't exist; credible source (Phys.org, LMU/Baghdad)",
-   "searchable_name": "Babylonian Erra Epic"
+   "title": "120 Lines Added to Mesopotamian Literary Work",
+   "source": "Archaeology Magazine",
+   "link": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/",
+   "published": "2026-12-17 18:30 UTC",
+   "age_h": 38.6,
+   "score": 95,
+   "why": "120 new lines found in ancient Mesopotamian text — unprecedented, real, and directly challenges known literary history",
+   "searchable_name": "Mesopotamian literary text with 120 new lines"
   },
   {
-   "title": "Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
-   "published": "2026-12-17 15:20 UTC",
-   "age_h": 18.1,
-   "score": 87,
-   "why": "Rare 'magic bowls' found in Israel; unexpected for 1,000-year-old context; credible source (Smithsonian)",
-   "searchable_name": "Magic bowls in Ramla"
+   "title": "Surprising archaeological discovery in China: a historic tomb reveals 84 ceramic artifacts and bronze mirrors",
+   "source": "صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdWdzNExsVUZVSEQ1WWtUejhqZnZkOEhMMFA4MEhyTjBwcTBDX2NwaFgtZEdlVEttR1hxVHY2UUFvWU5jaEh5cDFucEtTUUV0c2poMkpRU0RwM3JoSTU1SVZhdmZDUGdrTVhYWDRNVlJMd2ZaVEpaLUVvNG1kcWl6VjV2dDF6SXhvY3JHeVRVWXM0VGtqbFZwMlJVUW1LbTVsd1o2TjFOeGU2NDhXaXd2Mjl5SF9UY0ZnV0xOOUpGMzg5NGVOc0ZXWmtOcWptVlhhdE5ReW1oODZYTFNoN3EwUWlXYTRHekx0SVkyRzBBb25ZYS1adkJXMw?oc=5",
+   "published": "2026-12-19 05:27 UTC",
+   "age_h": 3.6,
+   "score": 88,
+   "why": "Historic Chinese tomb reveals bronze mirrors and ceramics — rare, tangible, and unexpected in context",
+   "searchable_name": "Historic tomb in China with bronze mirrors"
   },
   {
-   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-   "source": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-   "published": "2026-12-16 12:38 UTC",
-   "age_h": 44.8,
+   "title": "Drought Reveals Hidden Roman Buildings Beyond the Walls of Dacia’s Capital",
+   "source": "Arkeonews",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYllEaVlnRGVLYUROblBjQ1RPbEF1T0dfZVIyT2V1ZDFHcGFEWjA3ZVQ4d050aVYyNGtnMFNtU0RIaDJaMUFvMnRCcG1uV3AxWEsxVkRIVVRFODJOcVRYa1RBcC1xSjkyd1hjMFJ6X2hKcU44S3IyTWRoUmxtQ0JqUXdQWl9wa19UaHZoRFRKeXQ1WU8zWVJKaDdhUWo?oc=5",
+   "published": "2026-12-18 23:55 UTC",
+   "age_h": 9.2,
    "score": 82,
-   "why": "146,000-year-old stone tools in China show advanced tech; contradicts assumptions about early human capability",
-   "searchable_name": "146,000-year-old stone tools in China"
+   "why": "Drought exposed Roman buildings beyond Dacia’s walls — hidden structures revealed by natural event, real and visual",
+   "searchable_name": "Hidden Roman buildings in Dacia"
   }
  ],
  "short": {
-  "title": "Erra Epic: Hidden War Order Revealed #Shorts",
-  "title_plain": "Erra Epic: Hidden War Order Revealed",
-  "hook": "Scientists just discovered 120 new lines of the Erra Epic — and it changes how we see Babylonian war gods.",
+  "title": "120 Lines Added to Babylonian Epic #Shorts",
+  "title_plain": "120 Lines Added to Babylonian Epic",
+  "hook": "Scientists just added 120 lines to the Erra Epic — and it changes how we see Babylonian gods.",
   "overlay": [
    "ERRA EPIC",
-   "HIDDEN WAR ORDER"
+   "TEXT MISSING FOR DECAD"
   ],
   "script": [
-   "Scientists just discovered 120 new lines of the Erra Epic — and it changes how we see Babylonian war gods.",
-   "For decades, fragments lay unread in Iraq's museums, hidden by war and politics.",
-   "An AI tool matched scattered fragments, restoring lost passages from clay tablets.",
-   "Now it's clear: Marduk, Babylon's supreme god, orders the destruction of his own land.",
-   "This shifts the epic from chaos to a deliberate, divine command to destroy Babylonia.",
-   "The epic is 80% dialogue — a dramatic, literary form unlike any other Babylonian text.",
-   "Did Marduk order destruction or just watch it happen?",
+   "Scientists just added 120 lines to the Erra Epic — and it changes how we see Babylonian gods.",
+   "The text was hidden in cuneiform tablets stored in Iraq’s national museum for decades.",
+   "AI tools helped recover lines from small clay fragments, including a speech by Marduk.",
+   "In this speech, Marduk orders the destruction of his own country — a major shift from previous beliefs.",
+   "Previously, Erra was thought to cause destruction, but now Marduk himself is blamed.",
+   "The discovery suggests Babylonian mythology may have deeper political tensions than thought.",
+   "Did Marduk’s self-destructive order reveal a hidden critique of Babylonian power?",
    "Tap the link below for the full case file."
   ],
-  "description": "Previously unknown lines of the Babylonian Erra Epic, discovered in Iraq's National Museum, reveal that Marduk orders the destruction of Babylonia — a finding that challenges prior interpretations of the god as distracted. The new lines, identified through AI-assisted fragment matching, show Marduk directly commanding war. Around 90% of the original text is now accessible. Source: Phys.org, https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html\nFull case file: https://youtu.be/MPYdONlD6A4\nImages: Mary Harrsch / CC BY 2.0 / Wikimedia Commons; Osama Shukir Muhammed Amin FRCP(Glasg) / CC BY-SA 4.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientmesopotamia #erraepic #cuneiform #Shorts",
+  "description": "A newly discovered 120-line expansion of the Erra Epic, found in cuneiform tablets at the Iraq National Museum, reveals a previously unknown speech by Marduk ordering the destruction of Babylon. Researchers used AI tools to recover text from small clay fragments. The finding shifts responsibility from the god Erra to Marduk, suggesting a deeper internal conflict in the narrative. This is the largest expansion to the text in about 100 years. Source: Archaeology Magazine, https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Osama Sarm / CC BY-SA 4.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#mesopotamia #ancientliterature #archaeology #Shorts",
   "tags": [
-   "ancient mesopotamia",
-   "erra epic",
+   "mesopotamia",
+   "ancient literature",
    "cuneiform",
-   "babylonian literature",
-   "iraq archaeology",
+   "babylon",
+   "iraq museum",
    "ai archaeology",
-   "bible parallels",
-   "ancient war epics",
+   "errae epic",
    "marduk",
-   "iraq museums"
+   "ancient texts",
+   "bible parallels"
   ],
-  "tags_csv": "ancient mesopotamia, erra epic, cuneiform, babylonian literature, iraq archaeology, ai archaeology, bible parallels, ancient war epics, marduk, iraq museums",
-  "pinned_comment": "Marduk ordered the destruction of Babylonia — or was he merely distracted? The final chapter may have been used as an amulet by Assyrians. Full case file: The Bronze Ring Nobody Can Explain (link above)",
+  "tags_csv": "mesopotamia, ancient literature, cuneiform, babylon, iraq museum, ai archaeology, errae epic, marduk, ancient texts, bible parallels",
+  "pinned_comment": "Marduk ordering Babylon’s destruction, or Erra still the main villain? The speech shows Marduk directly commands destruction — a shift from earlier beliefs. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
-   "id": "MPYdONlD6A4",
-   "title": "The Bronze Ring Nobody Can Explain",
-   "url": "https://youtu.be/MPYdONlD6A4"
+   "id": "BDB2DcM3w14",
+   "title": "Filippo Biondi's Pyramid Scan: Aliens or Science?",
+   "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "Phys.org",
-   "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
-   "headline": "Babylonian Erra Epic: 120 previously unknown lines discovered",
-   "published": "2026-12-16 16:40 UTC"
+   "name": "Archaeology Magazine",
+   "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/",
+   "headline": "120 Lines Added to Mesopotamian Literary Work",
+   "published": "2026-12-17 18:30 UTC"
   },
-  "duration_s": 47.5,
-  "size_mb": 30.2,
+  "duration_s": 48.9,
+  "size_mb": 28.8,
   "voice": "kokoro-narrator",
   "credits": [
    {
-    "credit": "Photo: Mary Harrsch / CC BY 2.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Tablet_from_Nippur,_Sumeria_(Modern_Iraq)_2300_-_2100_BCE.jpg"
-   },
-   {
-    "credit": "Photo: Osama Shukir Muhammed Amin FRCP(Glasg) / CC BY-SA 4.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Carved_ivory_panel_showing_Egyptianized_scene._From_Nimrud,_Iraq._Iraq_Museum,_Baghdad.jpg"
+    "credit": "Photo: Osama Sarm / CC BY-SA 4.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_in_Babylon.jpg"
    }
   ],
   "visuals": [
    "ai",
-   "photo",
    "ai",
-   "photo",
    "ai",
-   "photo",
+   "ai",
+   "ai",
+   "ai",
    "photo"
   ],
-  "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261218-r52/AncientMachines-Short-20261218.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261218-r52",
+  "fact_check": [
+   "In this speech, Marduk orders the destruction of Babylon — a major shift from previous beliefs."
+  ],
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261219-r53/AncientMachines-Short-20261219.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261219-r53",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261218.mp4",
+  "file": "AncientMachines-Short-20261219.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-19",
+   "title": "120 Lines Added to Babylonian Epic #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261219-r53",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261219-r53/AncientMachines-Short-20261219.mp4"
+  },
   {
    "date": "2026-12-18",
    "title": "Erra Epic: Hidden War Order Revealed #Shorts",
@@ -189,12 +193,6 @@
    "title": "Comal in Maya Tomb Reveals Teotihuacan Link #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261206-r40",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261206-r40/AncientMachines-Short-20261206.mp4"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Abusir Pyramid: Hidden Chamber Found #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261205-r39",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261205-r39/AncientMachines-Short-20261205.mp4"
   }
  ],
  "llm_calls": 4,
