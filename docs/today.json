@@ -1,75 +1,75 @@
 {
- "date": "2026-12-19",
- "generated_at_utc": "2026-12-19 09:04 UTC",
- "generated_at_tehran": "2026-12-19 12:34",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/50468421455",
+ "date": "2026-12-20",
+ "generated_at_utc": "2026-12-20 09:16 UTC",
+ "generated_at_tehran": "2026-12-20 12:46",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/50606273666",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "120 Lines Added to Mesopotamian Literary Work",
-   "source": "Archaeology Magazine",
-   "link": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/",
-   "published": "2026-12-17 18:30 UTC",
-   "age_h": 38.6,
+   "title": "Chinese archaeologists find 10,000-year-old relics of a lost marine civilisation",
+   "source": "South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1lSZFhEVklrZ1Q3c0l2b012eTAwbi1ZM3JuUW42M2txbk9CQ21idFoxbERvRGJyb0gwbWsyMU12SUxNUEI0SkV0aEdWZVdPdXZGdENqVXFyRElHV3JTd3RfRktsRE1fYXY5RlFWMXFJOEtXbG5sbTJ5Y3F3aVVSem1SVEJYcERWdW4ycXlVQXJLcDBwNGNLVXIxV1BzOE96cDF4dEh2QnFCbWN2WS1OS1JnV0dhWC11WTFhZkJn0gG-AUFVX3lxTE9uWk9IZWRhV1hVWDhVVWJGaU1PY3JrSHU3MjJNc3djaVEzVU1VLWtJZmlPX3dTTVVGakZVRFdjSlRHNWNlXzNGdUxQcUpleWotT1FUaUxieWZBRndnTFNDRHlVSWJJNzBBVnRyNG5EVC1oQlhiWGYzTVVOYnNJU1FSSklFd1d2SjBSb29YQzdEeTBVXzB4OE8zb05SZ3Q2eVhjal9vVFJKVWgyXzRRWHI2ZDVNSWVvaGs4X2JTSlE?oc=5",
+   "published": "2026-12-20 04:00 UTC",
+   "age_h": 5.3,
    "score": 95,
-   "why": "120 new lines found in ancient Mesopotamian text — unprecedented, real, and directly challenges known literary history",
-   "searchable_name": "Mesopotamian literary text with 120 new lines"
+   "why": "10,000-year-old marine civilization relics in China — shouldn't exist, major new evidence",
+   "searchable_name": "10,000-year-old marine civilization relics China"
   },
   {
-   "title": "Surprising archaeological discovery in China: a historic tomb reveals 84 ceramic artifacts and bronze mirrors",
-   "source": "صوت الإمارات",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdWdzNExsVUZVSEQ1WWtUejhqZnZkOEhMMFA4MEhyTjBwcTBDX2NwaFgtZEdlVEttR1hxVHY2UUFvWU5jaEh5cDFucEtTUUV0c2poMkpRU0RwM3JoSTU1SVZhdmZDUGdrTVhYWDRNVlJMd2ZaVEpaLUVvNG1kcWl6VjV2dDF6SXhvY3JHeVRVWXM0VGtqbFZwMlJVUW1LbTVsd1o2TjFOeGU2NDhXaXd2Mjl5SF9UY0ZnV0xOOUpGMzg5NGVOc0ZXWmtOcWptVlhhdE5ReW1oODZYTFNoN3EwUWlXYTRHekx0SVkyRzBBb25ZYS1adkJXMw?oc=5",
-   "published": "2026-12-19 05:27 UTC",
-   "age_h": 3.6,
+   "title": "Rare intact burial sheds light on Egypt’s Hyksos era",
+   "source": "Egyptian Gazette",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmc2alN0dUFTVGZVRnNYZzZxeUNTa1czbjlvMXlJazdEckRrcVhSRnFhV2tzMjN2STdTVkNTV3RGdkx6TTZ5c0llR3hiYVFPdnYzamxZcmFLRUlWSW5BY2dIbWkxUWE5QVV5VlljemNCRkV3Wm1fWGY0dFlzVllTXzhXSTRmOEtiT3BOZk5lQm1EdVQxNl82MDVUUm9mVWxET0gzY19B?oc=5",
+   "published": "2026-12-20 01:00 UTC",
+   "age_h": 8.3,
    "score": 88,
-   "why": "Historic Chinese tomb reveals bronze mirrors and ceramics — rare, tangible, and unexpected in context",
-   "searchable_name": "Historic tomb in China with bronze mirrors"
+   "why": "Rare intact burial reveals new insights into Hyksos era — unexpected preservation, real archaeological significance",
+   "searchable_name": "Hyksos era burial Egypt"
   },
   {
-   "title": "Drought Reveals Hidden Roman Buildings Beyond the Walls of Dacia’s Capital",
-   "source": "Arkeonews",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYllEaVlnRGVLYUROblBjQ1RPbEF1T0dfZVIyT2V1ZDFHcGFEWjA3ZVQ4d050aVYyNGtnMFNtU0RIaDJaMUFvMnRCcG1uV3AxWEsxVkRIVVRFODJOcVRYa1RBcC1xSjkyd1hjMFJ6X2hKcU44S3IyTWRoUmxtQ0JqUXdQWl9wa19UaHZoRFRKeXQ1WU8zWVJKaDdhUWo?oc=5",
-   "published": "2026-12-18 23:55 UTC",
-   "age_h": 9.2,
+   "title": "Archaeologists Just Found a Massive Hidden Sealed Tomb in Peru",
+   "source": "Finger Lakes Times",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMEVOR2haT0tRU2xjbmhPODlPNkRsZms2bnN1NjRVVXZ6dDhnRGQzbzdyVHQ1dGFFY1lHRzk4cG5XSGdvU3p3R2N5c2MxLS1rd3ZCX1VhMWxHMzVReDA2eEl5NlZPSlJaNEFpYkpqcS1MX2x4WV8yazhfRnZHWVBwSlNEeU5KOExkTDdka3NwLU93ekd5bVkzQzdXa29vRUN0cklHYk44ekVadndsOVNrbVZKQnVlN1lHazc2QlpoZDVFS1hJeGJGMG85Y3hvckJBZXhvdmpNNG5vX1FoVE5lazRXYTBUWEk?oc=5",
+   "published": "2026-12-19 19:00 UTC",
+   "age_h": 14.3,
    "score": 82,
-   "why": "Drought exposed Roman buildings beyond Dacia’s walls — hidden structures revealed by natural event, real and visual",
-   "searchable_name": "Hidden Roman buildings in Dacia"
+   "why": "Massive hidden sealed tomb in Peru — visual, mysterious, contradicts known history",
+   "searchable_name": "massive hidden sealed tomb Peru"
   }
  ],
  "short": {
-  "title": "120 Lines Added to Babylonian Epic #Shorts",
-  "title_plain": "120 Lines Added to Babylonian Epic",
-  "hook": "Scientists just added 120 lines to the Erra Epic — and it changes how we see Babylonian gods.",
+  "title": "Tetinefer's Tomb: Hidden in Sand, Sheds Light on #Shorts",
+  "title_plain": "Tetinefer's Tomb: Hidden in Sand, Sheds Light on",
+  "hook": "Tetinefer’s tomb, buried near Hatshepsut’s temple, reveals daily life during Egypt’s Hyksos era.",
   "overlay": [
-   "ERRA EPIC",
-   "TEXT MISSING FOR DECAD"
+   "TETINEFER'S TOMB",
+   "BURIED UNDER SAND"
   ],
   "script": [
-   "Scientists just added 120 lines to the Erra Epic — and it changes how we see Babylonian gods.",
-   "The text was hidden in cuneiform tablets stored in Iraq’s national museum for decades.",
-   "AI tools helped recover lines from small clay fragments, including a speech by Marduk.",
-   "In this speech, Marduk orders the destruction of his own country — a major shift from previous beliefs.",
-   "Previously, Erra was thought to cause destruction, but now Marduk himself is blamed.",
-   "The discovery suggests Babylonian mythology may have deeper political tensions than thought.",
-   "Did Marduk’s self-destructive order reveal a hidden critique of Babylonian power?",
+   "Tetinefer’s tomb, buried near Hatshepsut’s temple, reveals daily life during Egypt’s Hyksos era.",
+   "Its intact furnishings — a chair, washing seat, and canopic jars — show a thriving local administration.",
+   "The wooden chair and pottery jars, with Sons of Horus lids, prove skilled craftsmanship survived political chaos.",
+   "Archaeologists believe Senenmut’s temple construction centuries later sealed the tomb, preserving it.",
+   "This burial offers rare insight into local leaders, not just kings, during a time of foreign rule and conflict.",
+   "Craftsmen in southern Egypt maintained traditions, showing society endured despite war and upheaval.",
+   "Did local officials truly shape Egypt’s stability during the Hyksos struggle?",
    "Tap the link below for the full case file."
   ],
-  "description": "A newly discovered 120-line expansion of the Erra Epic, found in cuneiform tablets at the Iraq National Museum, reveals a previously unknown speech by Marduk ordering the destruction of Babylon. Researchers used AI tools to recover text from small clay fragments. The finding shifts responsibility from the god Erra to Marduk, suggesting a deeper internal conflict in the narrative. This is the largest expansion to the text in about 100 years. Source: Archaeology Magazine, https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Osama Sarm / CC BY-SA 4.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#mesopotamia #ancientliterature #archaeology #Shorts",
+  "description": "Tetinefer’s tomb, found near Hatshepsut’s temple in East Asasif, contains intact burial furnishings from the 17th Dynasty (1580–1550 BC). The wooden chair, washing seat, and canopic jars with Sons of Horus lids suggest skilled local craftsmanship. Archaeologists believe Senenmut’s temple construction centuries later sealed the tomb, preserving it. This discovery provides rare insight into provincial administration and daily life during Egypt’s Hyksos era, when the country was divided between northern Hyksos rule and southern Theban resistance. The findings highlight the resilience of cultural and economic practices in Upper Egypt. Source: Egyptian Gazette, https://egyptian-gazette.com/entertainment/tourism/rare-intact-burial-sheds-light-on-egypts-hyksos-era/\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons; Wikimedia Commons / CC0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #hyksosera #shorts #Shorts",
   "tags": [
-   "mesopotamia",
-   "ancient literature",
-   "cuneiform",
-   "babylon",
-   "iraq museum",
-   "ai archaeology",
-   "errae epic",
-   "marduk",
-   "ancient texts",
-   "bible parallels"
+   "ancient egypt",
+   "hyksos era",
+   "teteinefer",
+   "luxor",
+   "east asasif",
+   "burial tomb",
+   "17th dynasty",
+   "canopic jars",
+   "craftsmanship",
+   "senenmut"
   ],
-  "tags_csv": "mesopotamia, ancient literature, cuneiform, babylon, iraq museum, ai archaeology, errae epic, marduk, ancient texts, bible parallels",
-  "pinned_comment": "Marduk ordering Babylon’s destruction, or Erra still the main villain? The speech shows Marduk directly commands destruction — a shift from earlier beliefs. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "tags_csv": "ancient egypt, hyksos era, teteinefer, luxor, east asasif, burial tomb, 17th dynasty, canopic jars, craftsmanship, senenmut",
+  "pinned_comment": "Was Tetinefer a mayor or governor? The title 'Haty-a' suggests a local administrative role, indicating organized governance in Upper Egypt during political upheaval. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
    "id": "BDB2DcM3w14",
@@ -77,39 +77,47 @@
    "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "Archaeology Magazine",
-   "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/",
-   "headline": "120 Lines Added to Mesopotamian Literary Work",
-   "published": "2026-12-17 18:30 UTC"
+   "name": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/entertainment/tourism/rare-intact-burial-sheds-light-on-egypts-hyksos-era/",
+   "headline": "Rare intact burial sheds light on Egypt’s Hyksos era",
+   "published": "2026-12-20 01:00 UTC"
   },
-  "duration_s": 48.9,
-  "size_mb": 28.8,
+  "duration_s": 54.1,
+  "size_mb": 26.2,
   "voice": "kokoro-narrator",
   "credits": [
    {
-    "credit": "Photo: Osama Sarm / CC BY-SA 4.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Street_in_Babylon.jpg"
+    "credit": "Photo: Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Burial_Chamber_(28132908333).jpg"
+   },
+   {
+    "credit": "Photo: Wikimedia Commons / CC0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Canopic_jar_of_Ptahhotep_with_a_human-headed_lid,_alabaster_-_Museo_Egizio,_Turin_C_3214-01_p03.jpg"
    }
   ],
   "visuals": [
    "ai",
+   "photo",
+   "photo",
+   "photo",
    "ai",
-   "ai",
-   "ai",
-   "ai",
-   "ai",
-   "photo"
+   "photo",
+   "ai"
   ],
-  "fact_check": [
-   "In this speech, Marduk orders the destruction of Babylon — a major shift from previous beliefs."
-  ],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261219-r53/AncientMachines-Short-20261219.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261219-r53",
+  "fact_check": [],
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261220-r54/AncientMachines-Short-20261220.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261220-r54",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261219.mp4",
+  "file": "AncientMachines-Short-20261220.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-20",
+   "title": "Tetinefer's Tomb: Hidden in Sand, Sheds Light on #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261220-r54",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261220-r54/AncientMachines-Short-20261220.mp4"
+  },
   {
    "date": "2026-12-19",
    "title": "120 Lines Added to Babylonian Epic #Shorts",
@@ -187,12 +195,6 @@
    "title": "Tortilla Griddle in Maya Tomb Raises Teotihuacan #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261207-r41",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261207-r41/AncientMachines-Short-20261207.mp4"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Comal in Maya Tomb Reveals Teotihuacan Link #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261206-r40",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261206-r40/AncientMachines-Short-20261206.mp4"
   }
  ],
  "llm_calls": 4,
