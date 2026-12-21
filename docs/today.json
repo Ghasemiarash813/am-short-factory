@@ -1,117 +1,113 @@
 {
- "date": "2026-12-20",
- "generated_at_utc": "2026-12-20 09:16 UTC",
- "generated_at_tehran": "2026-12-20 12:46",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/50606273666",
+ "date": "2026-12-21",
+ "generated_at_utc": "2026-12-21 10:24 UTC",
+ "generated_at_tehran": "2026-12-21 13:54",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/50779603316",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Chinese archaeologists find 10,000-year-old relics of a lost marine civilisation",
-   "source": "South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1lSZFhEVklrZ1Q3c0l2b012eTAwbi1ZM3JuUW42M2txbk9CQ21idFoxbERvRGJyb0gwbWsyMU12SUxNUEI0SkV0aEdWZVdPdXZGdENqVXFyRElHV3JTd3RfRktsRE1fYXY5RlFWMXFJOEtXbG5sbTJ5Y3F3aVVSem1SVEJYcERWdW4ycXlVQXJLcDBwNGNLVXIxV1BzOE96cDF4dEh2QnFCbWN2WS1OS1JnV0dhWC11WTFhZkJn0gG-AUFVX3lxTE9uWk9IZWRhV1hVWDhVVWJGaU1PY3JrSHU3MjJNc3djaVEzVU1VLWtJZmlPX3dTTVVGakZVRFdjSlRHNWNlXzNGdUxQcUpleWotT1FUaUxieWZBRndnTFNDRHlVSWJJNzBBVnRyNG5EVC1oQlhiWGYzTVVOYnNJU1FSSklFd1d2SjBSb29YQzdEeTBVXzB4OE8zb05SZ3Q2eVhjal9vVFJKVWgyXzRRWHI2ZDVNSWVvaGs4X2JTSlE?oc=5",
-   "published": "2026-12-20 04:00 UTC",
-   "age_h": 5.3,
+   "title": "Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saqqara - Tourism - Egypt",
+   "source": "Ahram Online",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UM3VfNWJGVWFPb3E4R3o4ZjJIeE5ETGVYeG9aaWcyVWFrNjN3bE5DTkJ0eU50c3h1eFJadDZ2d2VLb21qT2R0VUEwT3lJWWlXaXRwRDZ2YmU?oc=5",
+   "published": "2026-12-21 09:27 UTC",
+   "age_h": 1.0,
    "score": 95,
-   "why": "10,000-year-old marine civilization relics in China — shouldn't exist, major new evidence",
-   "searchable_name": "10,000-year-old marine civilization relics China"
+   "why": "New sarcophagi linked to Ramses II’s son and wife in Saqqara — rare, high-profile, credible source, directly ties to known royal lineage and site",
+   "searchable_name": "Sarcophagi linked to Ramses II's son and wife in Saqqara"
   },
   {
-   "title": "Rare intact burial sheds light on Egypt’s Hyksos era",
-   "source": "Egyptian Gazette",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmc2alN0dUFTVGZVRnNYZzZxeUNTa1czbjlvMXlJazdEckRrcVhSRnFhV2tzMjN2STdTVkNTV3RGdkx6TTZ5c0llR3hiYVFPdnYzamxZcmFLRUlWSW5BY2dIbWkxUWE5QVV5VlljemNCRkV3Wm1fWGY0dFlzVllTXzhXSTRmOEtiT3BOZk5lQm1EdVQxNl82MDVUUm9mVWxET0gzY19B?oc=5",
-   "published": "2026-12-20 01:00 UTC",
-   "age_h": 8.3,
+   "title": "Tamil Nadu’s 3,000-year-old mystery: Two unusually tall human skeletons unearthed in Tenkasi",
+   "source": "News9live",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOFIxdjN2UjF6TzBISEhYSzFRUktQMnVadGJJcllwVzVDeTJPT05zVHczRzRELXhLYzAzQm9xdTlaWUQ3dlJRcU9QeFJCa3htMEtsT2xlLWpKMTBaa1RpcnFiVEV6cURCUTRrUjFTS3I1a01kQUx0S2ZhZ1RMc1Ztclp3bFphR0tRMlRwTjBBMEV5aHVqSVE2YTNLUExOVXB3amk2a2JfSjdJLXFOZEFtMWVjSWJsd9IBuwFBVV95cUxNbkY4dHNxay1nMzI2N2ZpU251MmVPalBSUktHWHBHWUc4ZlVwdm5JZjlhZlgtRngxYklHWldVLW1RekdEaW9OS3FDZFhQYm1fUmwtZ19OWmRfVnBOOFBtRWlJN0NIUUo3LTdnc2xUVVNWdk90Ym5FWXpiUmp2YTl1M29ycXl3Z2REeDIxa09fMTdWZUFFQ2MwUXZvMmh4WVNORHRreDFvTTc2N0ZwUEVRZHpGeUhoVjJuYnJB?oc=5",
+   "published": "2026-12-21 08:44 UTC",
+   "age_h": 1.7,
    "score": 88,
-   "why": "Rare intact burial reveals new insights into Hyksos era — unexpected preservation, real archaeological significance",
-   "searchable_name": "Hyksos era burial Egypt"
+   "why": "Unusually tall human skeletons in Tamil Nadu challenge known human growth norms — visually striking, scientifically intriguing, fresh find",
+   "searchable_name": "Two unusually tall human skeletons in Tamil Nadu"
   },
   {
-   "title": "Archaeologists Just Found a Massive Hidden Sealed Tomb in Peru",
-   "source": "Finger Lakes Times",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMEVOR2haT0tRU2xjbmhPODlPNkRsZms2bnN1NjRVVXZ6dDhnRGQzbzdyVHQ1dGFFY1lHRzk4cG5XSGdvU3p3R2N5c2MxLS1rd3ZCX1VhMWxHMzVReDA2eEl5NlZPSlJaNEFpYkpqcS1MX2x4WV8yazhfRnZHWVBwSlNEeU5KOExkTDdka3NwLU93ekd5bVkzQzdXa29vRUN0cklHYk44ekVadndsOVNrbVZKQnVlN1lHazc2QlpoZDVFS1hJeGJGMG85Y3hvckJBZXhvdmpNNG5vX1FoVE5lazRXYTBUWEk?oc=5",
-   "published": "2026-12-19 19:00 UTC",
-   "age_h": 14.3,
+   "title": "Excavations in Shaanxi unexpectedly reveal a 4,300-year-old ancient city.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkRqVHpoWkp3RjdzcmotcjhEZzZGc0wxeTVjeHQ3Qmw2RW44YmtmckR5bkFsNmQ0aTFuS1VKUEFfUWNFcXphTXl6Q0dIQ0pJckMzR25nQmRWWU4ta0NiVTdDeTlqRFJXUVBndGtrLWVOaWV4UVlrS2lna3l4cXZUWVBDcUtXNjF0RlNrNE9YYWpaaG9USkhyMWJZREw?oc=5",
+   "published": "2026-12-21 03:42 UTC",
+   "age_h": 6.7,
    "score": 82,
-   "why": "Massive hidden sealed tomb in Peru — visual, mysterious, contradicts known history",
-   "searchable_name": "massive hidden sealed tomb Peru"
+   "why": "4,300-year-old ancient city unexpectedly revealed in Shaanxi — major discovery, long-term significance, credible reporting",
+   "searchable_name": "4,300-year-old ancient city in Shaanxi"
   }
  ],
  "short": {
-  "title": "Tetinefer's Tomb: Hidden in Sand, Sheds Light on #Shorts",
-  "title_plain": "Tetinefer's Tomb: Hidden in Sand, Sheds Light on",
-  "hook": "Tetinefer’s tomb, buried near Hatshepsut’s temple, reveals daily life during Egypt’s Hyksos era.",
+  "title": "Tall Skeletons in Tamil Nadu's Malayadipatti #Shorts",
+  "title_plain": "Tall Skeletons in Tamil Nadu's Malayadipatti",
+  "hook": "Two 3,000-year-old skeletons found in Malayadipatti, Tamil Nadu.",
   "overlay": [
-   "TETINEFER'S TOMB",
-   "BURIED UNDER SAND"
+   "SKELETONS",
+   "UNUSUALLY TALL"
   ],
   "script": [
-   "Tetinefer’s tomb, buried near Hatshepsut’s temple, reveals daily life during Egypt’s Hyksos era.",
-   "Its intact furnishings — a chair, washing seat, and canopic jars — show a thriving local administration.",
-   "The wooden chair and pottery jars, with Sons of Horus lids, prove skilled craftsmanship survived political chaos.",
-   "Archaeologists believe Senenmut’s temple construction centuries later sealed the tomb, preserving it.",
-   "This burial offers rare insight into local leaders, not just kings, during a time of foreign rule and conflict.",
-   "Craftsmen in southern Egypt maintained traditions, showing society endured despite war and upheaval.",
-   "Did local officials truly shape Egypt’s stability during the Hyksos struggle?",
+   "Two 3,000-year-old skeletons found in Malayadipatti, Tamil Nadu.",
+   "Both are estimated to be taller than 1.83 metres — unusually tall for the era.",
+   "They were buried with legs bent at the knees and nearby pottery suggests ritual burial.",
+   "Teeth indicate middle age at death; sex and exact age still under study.",
+   "The site yielded 5,000 artefacts, including Tamil-Brahmi inscriptions and a 2,500-year-old brick stepwell.",
+   "If dated to 1000 BCE, they lived five centuries before the Buddha.",
+   "Did ancient southern India have a population with unusually tall stature?",
    "Tap the link below for the full case file."
   ],
-  "description": "Tetinefer’s tomb, found near Hatshepsut’s temple in East Asasif, contains intact burial furnishings from the 17th Dynasty (1580–1550 BC). The wooden chair, washing seat, and canopic jars with Sons of Horus lids suggest skilled local craftsmanship. Archaeologists believe Senenmut’s temple construction centuries later sealed the tomb, preserving it. This discovery provides rare insight into provincial administration and daily life during Egypt’s Hyksos era, when the country was divided between northern Hyksos rule and southern Theban resistance. The findings highlight the resilience of cultural and economic practices in Upper Egypt. Source: Egyptian Gazette, https://egyptian-gazette.com/entertainment/tourism/rare-intact-burial-sheds-light-on-egypts-hyksos-era/\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons; Wikimedia Commons / CC0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #hyksosera #shorts #Shorts",
+  "description": "Two 3,000-year-old skeletons were found in Malayadipatti, Tamil Nadu. Both are estimated to be taller than 1.83 metres, a notable feature for the period. The burial shows ritualistic practices, with pottery and other artefacts nearby. Teeth suggest middle age at death, but biological sex and exact age remain undetermined. Scientists are awaiting radiocarbon dating to confirm the age and place these individuals in southern Indian history. Source: News9live, https://www.news9live.com/science/tamil-nadu-tenkasi-3000-year-old-human-skeletons-malayadipatti-excavation-3035180\nFull case file: https://youtu.be/MPYdONlD6A4\nSome visuals are AI illustrations.\n#ancientindia #archaeology #tamilnadu #Shorts",
   "tags": [
-   "ancient egypt",
-   "hyksos era",
-   "teteinefer",
-   "luxor",
-   "east asasif",
-   "burial tomb",
-   "17th dynasty",
-   "canopic jars",
-   "craftsmanship",
-   "senenmut"
+   "ancient india",
+   "tamil nadu",
+   "malayadipatti",
+   "archaeology",
+   "human remains",
+   "tamil brahmi",
+   "burial practices",
+   "ancient skeletons",
+   "indian history"
   ],
-  "tags_csv": "ancient egypt, hyksos era, teteinefer, luxor, east asasif, burial tomb, 17th dynasty, canopic jars, craftsmanship, senenmut",
-  "pinned_comment": "Was Tetinefer a mayor or governor? The title 'Haty-a' suggests a local administrative role, indicating organized governance in Upper Egypt during political upheaval. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "tags_csv": "ancient india, tamil nadu, malayadipatti, archaeology, human remains, tamil brahmi, burial practices, ancient skeletons, indian history",
+  "pinned_comment": "Were these individuals part of a distinct population group, or just outliers? One key detail: the skeletons were found near a 2,500-year-old brick stepwell. Full case file: The Bronze Ring Nobody Can Explain (link above)",
   "end_question": "What do you think?",
   "related_video": {
-   "id": "BDB2DcM3w14",
-   "title": "Filippo Biondi's Pyramid Scan: Aliens or Science?",
-   "url": "https://youtu.be/BDB2DcM3w14"
+   "id": "MPYdONlD6A4",
+   "title": "The Bronze Ring Nobody Can Explain",
+   "url": "https://youtu.be/MPYdONlD6A4"
   },
   "source": {
-   "name": "Egyptian Gazette",
-   "url": "https://egyptian-gazette.com/entertainment/tourism/rare-intact-burial-sheds-light-on-egypts-hyksos-era/",
-   "headline": "Rare intact burial sheds light on Egypt’s Hyksos era",
-   "published": "2026-12-20 01:00 UTC"
+   "name": "News9live",
+   "url": "https://www.news9live.com/science/tamil-nadu-tenkasi-3000-year-old-human-skeletons-malayadipatti-excavation-3035180",
+   "headline": "Tamil Nadu’s 3,000-year-old mystery: Two unusually tall human skeletons unearthed in Tenkasi",
+   "published": "2026-12-21 08:44 UTC"
   },
-  "duration_s": 54.1,
-  "size_mb": 26.2,
+  "duration_s": 46.6,
+  "size_mb": 25.0,
   "voice": "kokoro-narrator",
-  "credits": [
-   {
-    "credit": "Photo: Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Burial_Chamber_(28132908333).jpg"
-   },
-   {
-    "credit": "Photo: Wikimedia Commons / CC0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Canopic_jar_of_Ptahhotep_with_a_human-headed_lid,_alabaster_-_Museo_Egizio,_Turin_C_3214-01_p03.jpg"
-   }
-  ],
+  "credits": [],
   "visuals": [
    "ai",
-   "photo",
-   "photo",
-   "photo",
    "ai",
-   "photo",
+   "ai",
+   "ai",
+   "ai",
+   "ai",
    "ai"
   ],
   "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261220-r54/AncientMachines-Short-20261220.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261220-r54",
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261221-r55/AncientMachines-Short-20261221.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261221-r55",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261220.mp4",
+  "file": "AncientMachines-Short-20261221.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-21",
+   "title": "Tall Skeletons in Tamil Nadu's Malayadipatti #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261221-r55",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261221-r55/AncientMachines-Short-20261221.mp4"
+  },
   {
    "date": "2026-12-20",
    "title": "Tetinefer's Tomb: Hidden in Sand, Sheds Light on #Shorts",
@@ -189,12 +185,6 @@
    "title": "Gold Wreaths in 2200-Year-Old Romanian Tomb #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261208-r42",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261208-r42/AncientMachines-Short-20261208.mp4"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Tortilla Griddle in Maya Tomb Raises Teotihuacan #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261207-r41",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261207-r41/AncientMachines-Short-20261207.mp4"
   }
  ],
  "llm_calls": 4,
