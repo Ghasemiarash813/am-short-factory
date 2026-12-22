@@ -1,107 +1,127 @@
 {
- "date": "2026-12-21",
- "generated_at_utc": "2026-12-21 10:24 UTC",
- "generated_at_tehran": "2026-12-21 13:54",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/50779603316",
+ "date": "2026-12-22",
+ "generated_at_utc": "2026-12-22 10:01 UTC",
+ "generated_at_tehran": "2026-12-22 13:31",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/51028541262",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saqqara - Tourism - Egypt",
-   "source": "Ahram Online",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UM3VfNWJGVWFPb3E4R3o4ZjJIeE5ETGVYeG9aaWcyVWFrNjN3bE5DTkJ0eU50c3h1eFJadDZ2d2VLb21qT2R0VUEwT3lJWWlXaXRwRDZ2YmU?oc=5",
-   "published": "2026-12-21 09:27 UTC",
-   "age_h": 1.0,
+   "title": "Egypt Uncovers Royal Tombs Linked to Ramses II at Saqqara",
+   "source": "BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VTWVrT21xTk1FcEN1TzQzMDE3VURUWlJfTE1iT3IxbEw0OTlYQllqV1hxbDl0dkEzMGVIWVFzSm43MlNOeF9QbzdCdFRRcEtLaFpHam90YnBEWHR2RWhVSXNWME5QaUxKU3ozVnBwaFBIQQ?oc=5",
+   "published": "2026-12-22 09:05 UTC",
+   "age_h": 0.9,
    "score": 95,
-   "why": "New sarcophagi linked to Ramses II’s son and wife in Saqqara — rare, high-profile, credible source, directly ties to known royal lineage and site",
-   "searchable_name": "Sarcophagi linked to Ramses II's son and wife in Saqqara"
+   "why": "Royal tombs linked to Ramses II at Saqqara — major, verified discovery with credible sources",
+   "searchable_name": "Royal Tombs Linked to Ramses II at Saqqara"
   },
   {
-   "title": "Tamil Nadu’s 3,000-year-old mystery: Two unusually tall human skeletons unearthed in Tenkasi",
-   "source": "News9live",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOFIxdjN2UjF6TzBISEhYSzFRUktQMnVadGJJcllwVzVDeTJPT05zVHczRzRELXhLYzAzQm9xdTlaWUQ3dlJRcU9QeFJCa3htMEtsT2xlLWpKMTBaa1RpcnFiVEV6cURCUTRrUjFTS3I1a01kQUx0S2ZhZ1RMc1Ztclp3bFphR0tRMlRwTjBBMEV5aHVqSVE2YTNLUExOVXB3amk2a2JfSjdJLXFOZEFtMWVjSWJsd9IBuwFBVV95cUxNbkY4dHNxay1nMzI2N2ZpU251MmVPalBSUktHWHBHWUc4ZlVwdm5JZjlhZlgtRngxYklHWldVLW1RekdEaW9OS3FDZFhQYm1fUmwtZ19OWmRfVnBOOFBtRWlJN0NIUUo3LTdnc2xUVVNWdk90Ym5FWXpiUmp2YTl1M29ycXl3Z2REeDIxa09fMTdWZUFFQ2MwUXZvMmh4WVNORHRreDFvTTc2N0ZwUEVRZHpGeUhoVjJuYnJB?oc=5",
-   "published": "2026-12-21 08:44 UTC",
+   "title": "Egypt Discovers 3,200-Year-Old Tomb Linked To Son Of Pharaoh Ramses II",
+   "source": "WE News English",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEhjdGFlVzhoc0pKSkNScmRKbFBUbnhTS0tPSGtESUdveHlvZDNtbktPcktMbnRjQVM0Vmd0OU53UWVvX0pOS3paV3U0UEhmOElxeHdpdjUxTFhXM2trb0lIb3NPMTdjUjRROGFheXVVZGJ3bjU5eEFHNjBqWllfdHBpUGdaNUVfTHZNcThXSDlLVmZjbnlzbFpQUVM?oc=5",
+   "published": "2026-12-22 08:18 UTC",
    "age_h": 1.7,
-   "score": 88,
-   "why": "Unusually tall human skeletons in Tamil Nadu challenge known human growth norms — visually striking, scientifically intriguing, fresh find",
-   "searchable_name": "Two unusually tall human skeletons in Tamil Nadu"
+   "score": 90,
+   "why": "3,200-year-old tomb linked to son of Ramses II — specific, credible, and rare royal connection",
+   "searchable_name": "3,200-Year-Old Tomb Linked to Son of Pharaoh Ramses II"
   },
   {
-   "title": "Excavations in Shaanxi unexpectedly reveal a 4,300-year-old ancient city.",
-   "source": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkRqVHpoWkp3RjdzcmotcjhEZzZGc0wxeTVjeHQ3Qmw2RW44YmtmckR5bkFsNmQ0aTFuS1VKUEFfUWNFcXphTXl6Q0dIQ0pJckMzR25nQmRWWU4ta0NiVTdDeTlqRFJXUVBndGtrLWVOaWV4UVlrS2lna3l4cXZUWVBDcUtXNjF0RlNrNE9YYWpaaG9USkhyMWJZREw?oc=5",
-   "published": "2026-12-21 03:42 UTC",
-   "age_h": 6.7,
-   "score": 82,
-   "why": "4,300-year-old ancient city unexpectedly revealed in Shaanxi — major discovery, long-term significance, credible reporting",
-   "searchable_name": "4,300-year-old ancient city in Shaanxi"
+   "title": "Tombs of Ramesses II's Queen and Prince Discovered, Shedding Light on Ancient Egypt's Golden Age",
+   "source": "news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50S1BIM1ZGYWVkNnZGLXdVQ0M3YkxuMFRUVkhkdlVacEYxLVNfdHczNzdOZldGNkpWRzVtZUFFdWhyY2k0a2NPRTFRTnhqUzlLaUh0aHd0V1dDaUJjemVPOFhJbGpBMk1hS0s0SFBB?oc=5",
+   "published": "2026-12-22 01:42 UTC",
+   "age_h": 8.3,
+   "score": 85,
+   "why": "Tombs of Ramesses II's queen and prince reveal golden age details — high public interest, real evidence",
+   "searchable_name": "Tombs of Ramesses II's Queen and Prince Discovered"
   }
  ],
  "short": {
-  "title": "Tall Skeletons in Tamil Nadu's Malayadipatti #Shorts",
-  "title_plain": "Tall Skeletons in Tamil Nadu's Malayadipatti",
-  "hook": "Two 3,000-year-old skeletons found in Malayadipatti, Tamil Nadu.",
+  "title": "Saqqara Royal Tombs Linked to Ramses II #Shorts",
+  "title_plain": "Saqqara Royal Tombs Linked to Ramses II",
+  "hook": "Scientists just uncovered royal tombs linked to Ramses II at Saqqara - and it changes our understanding of royal burial traditions.",
   "overlay": [
-   "SKELETONS",
-   "UNUSUALLY TALL"
+   "ROYAL TOMBS",
+   "SAQQARA SECRETS"
   ],
   "script": [
-   "Two 3,000-year-old skeletons found in Malayadipatti, Tamil Nadu.",
-   "Both are estimated to be taller than 1.83 metres — unusually tall for the era.",
-   "They were buried with legs bent at the knees and nearby pottery suggests ritual burial.",
-   "Teeth indicate middle age at death; sex and exact age still under study.",
-   "The site yielded 5,000 artefacts, including Tamil-Brahmi inscriptions and a 2,500-year-old brick stepwell.",
-   "If dated to 1000 BCE, they lived five centuries before the Buddha.",
-   "Did ancient southern India have a population with unusually tall stature?",
+   "Scientists just uncovered royal tombs linked to Ramses II at Saqqara - and it changes our understanding of royal burial traditions.",
+   "Three pink granite sarcophagi were found, including ones for Queen Isetnofret I and Prince Khaemwaset.",
+   "The prince's sarcophagus shows early preparation, possibly indicating burial plans began in youth.",
+   "These tombs suggest Khaemwaset may have been buried near the Serapeum, challenging previous theories.",
+   "New evidence supports Isetnofret I's royal status through inscriptions on her sarcophagus.",
+   "Funerary objects hint at ancient beliefs in protection and rebirth in the afterlife.",
+   "Was Khaemwaset buried in the Serapeum or at Saqqara?",
    "Tap the link below for the full case file."
   ],
-  "description": "Two 3,000-year-old skeletons were found in Malayadipatti, Tamil Nadu. Both are estimated to be taller than 1.83 metres, a notable feature for the period. The burial shows ritualistic practices, with pottery and other artefacts nearby. Teeth suggest middle age at death, but biological sex and exact age remain undetermined. Scientists are awaiting radiocarbon dating to confirm the age and place these individuals in southern Indian history. Source: News9live, https://www.news9live.com/science/tamil-nadu-tenkasi-3000-year-old-human-skeletons-malayadipatti-excavation-3035180\nFull case file: https://youtu.be/MPYdONlD6A4\nSome visuals are AI illustrations.\n#ancientindia #archaeology #tamilnadu #Shorts",
+  "description": "Saqqara royal tombs linked to Ramses II include three pink granite sarcophagi, one for Queen Isetnofret I and another for Prince Khaemwaset. The discovery suggests burial arrangements may have been planned earlier than previously thought, with the prince's sarcophagus showing early preparation. Researchers are re-evaluating Khaemwaset’s burial site, possibly near the Serapeum. The findings provide new insight into royal family traditions and afterlife beliefs. Source: BeritaJejaring.co.id, https://beritajejaring.co.id/en/egypt-ramses-royal-tombs-saqqara\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons; ArchaiOptix / CC BY-SA 4.0 / Wikimedia Commons; Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #saqqara #Shorts",
   "tags": [
-   "ancient india",
-   "tamil nadu",
-   "malayadipatti",
+   "ancient egypt",
+   "saqqara",
+   "ramses ii",
+   "royal tombs",
+   "pharaohs",
    "archaeology",
-   "human remains",
-   "tamil brahmi",
-   "burial practices",
-   "ancient skeletons",
-   "indian history"
+   "khaemwaset",
+   "isetonofret i",
+   "burial traditions",
+   "egyptian tombs"
   ],
-  "tags_csv": "ancient india, tamil nadu, malayadipatti, archaeology, human remains, tamil brahmi, burial practices, ancient skeletons, indian history",
-  "pinned_comment": "Were these individuals part of a distinct population group, or just outliers? One key detail: the skeletons were found near a 2,500-year-old brick stepwell. Full case file: The Bronze Ring Nobody Can Explain (link above)",
+  "tags_csv": "ancient egypt, saqqara, ramses ii, royal tombs, pharaohs, archaeology, khaemwaset, isetonofret i, burial traditions, egyptian tombs",
+  "pinned_comment": "Was Khaemwaset buried in the Serapeum or at Saqqara? The prince’s sarcophagus shows early preparation, suggesting burial plans began in youth. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
-   "id": "MPYdONlD6A4",
-   "title": "The Bronze Ring Nobody Can Explain",
-   "url": "https://youtu.be/MPYdONlD6A4"
+   "id": "BDB2DcM3w14",
+   "title": "Filippo Biondi's Pyramid Scan: Aliens or Science?",
+   "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "News9live",
-   "url": "https://www.news9live.com/science/tamil-nadu-tenkasi-3000-year-old-human-skeletons-malayadipatti-excavation-3035180",
-   "headline": "Tamil Nadu’s 3,000-year-old mystery: Two unusually tall human skeletons unearthed in Tenkasi",
-   "published": "2026-12-21 08:44 UTC"
+   "name": "BeritaJejaring.co.id",
+   "url": "https://beritajejaring.co.id/en/egypt-ramses-royal-tombs-saqqara",
+   "headline": "Egypt Uncovers Royal Tombs Linked to Ramses II at Saqqara",
+   "published": "2026-12-22 09:05 UTC"
   },
-  "duration_s": 46.6,
-  "size_mb": 25.0,
+  "duration_s": 51.5,
+  "size_mb": 42.1,
   "voice": "kokoro-narrator",
-  "credits": [],
+  "credits": [
+   {
+    "credit": "Photo: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Saqqara,_Ancient_Egypt.jpg"
+   },
+   {
+    "credit": "Photo: ArchaiOptix / CC BY-SA 4.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_cut_from_pillar_of_the_tomb_of_Ramsesemperre_at_Saqqara_-_Bologna_MCA_EG_1913.jpg"
+   },
+   {
+    "credit": "Photo: Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Amulets_Inlaid_with_Glass,_from_Funerary_Offering_of_a_King,_30th_Dynasty_(28335693376).jpg"
+   }
+  ],
   "visuals": [
+   "photo",
+   "photo",
    "ai",
+   "photo",
    "ai",
-   "ai",
-   "ai",
-   "ai",
-   "ai",
-   "ai"
+   "photo",
+   "photo"
   ],
   "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261221-r55/AncientMachines-Short-20261221.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261221-r55",
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261222-r56/AncientMachines-Short-20261222.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261222-r56",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261221.mp4",
+  "file": "AncientMachines-Short-20261222.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-22",
+   "title": "Saqqara Royal Tombs Linked to Ramses II #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261222-r56",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261222-r56/AncientMachines-Short-20261222.mp4"
+  },
   {
    "date": "2026-12-21",
    "title": "Tall Skeletons in Tamil Nadu's Malayadipatti #Shorts",
@@ -179,12 +199,6 @@
    "title": "Teranothis: Stone Coffins With Gold Tongues #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261209-r43",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261209-r43/AncientMachines-Short-20261209.mp4"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Gold Wreaths in 2200-Year-Old Romanian Tomb #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261208-r42",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261208-r42/AncientMachines-Short-20261208.mp4"
   }
  ],
  "llm_calls": 4,
