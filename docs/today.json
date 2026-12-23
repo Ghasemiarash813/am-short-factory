@@ -1,75 +1,74 @@
 {
- "date": "2026-12-22",
- "generated_at_utc": "2026-12-22 10:01 UTC",
- "generated_at_tehran": "2026-12-22 13:31",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/51028541262",
+ "date": "2026-12-23",
+ "generated_at_utc": "2026-12-23 09:49 UTC",
+ "generated_at_tehran": "2026-12-23 13:19",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/51301841607",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Egypt Uncovers Royal Tombs Linked to Ramses II at Saqqara",
-   "source": "BeritaJejaring.co.id",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VTWVrT21xTk1FcEN1TzQzMDE3VURUWlJfTE1iT3IxbEw0OTlYQllqV1hxbDl0dkEzMGVIWVFzSm43MlNOeF9QbzdCdFRRcEtLaFpHam90YnBEWHR2RWhVSXNWME5QaUxKU3ozVnBwaFBIQQ?oc=5",
-   "published": "2026-12-22 09:05 UTC",
-   "age_h": 0.9,
+   "title": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+   "source": "Smithsonian",
+   "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+   "published": "2026-12-22 20:55 UTC",
+   "age_h": 12.9,
+   "score": 98,
+   "why": "New royal burial shaft with son of Ramses II in Saqqara — previously unknown, high significance",
+   "searchable_name": "Burial shaft of son of Ramses II in Saqqara"
+  },
+  {
+   "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+   "source": "Phys.org",
+   "link": "https://phys.org/news/2026-12-archaeologists-egypt-burial-shaft-linked.html",
+   "published": "2026-12-21 15:50 UTC",
+   "age_h": 42.0,
    "score": 95,
-   "why": "Royal tombs linked to Ramses II at Saqqara — major, verified discovery with credible sources",
-   "searchable_name": "Royal Tombs Linked to Ramses II at Saqqara"
+   "why": "Same discovery as #0 but from Phys.org — independent confirmation, strong credibility",
+   "searchable_name": "Burial shaft linked to son of King Ramses II in Egypt"
   },
   {
-   "title": "Egypt Discovers 3,200-Year-Old Tomb Linked To Son Of Pharaoh Ramses II",
-   "source": "WE News English",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEhjdGFlVzhoc0pKSkNScmRKbFBUbnhTS0tPSGtESUdveHlvZDNtbktPcktMbnRjQVM0Vmd0OU53UWVvX0pOS3paV3U0UEhmOElxeHdpdjUxTFhXM2trb0lIb3NPMTdjUjRROGFheXVVZGJ3bjU5eEFHNjBqWllfdHBpUGdaNUVfTHZNcThXSDlLVmZjbnlzbFpQUVM?oc=5",
-   "published": "2026-12-22 08:18 UTC",
-   "age_h": 1.7,
-   "score": 90,
-   "why": "3,200-year-old tomb linked to son of Ramses II — specific, credible, and rare royal connection",
-   "searchable_name": "3,200-Year-Old Tomb Linked to Son of Pharaoh Ramses II"
-  },
-  {
-   "title": "Tombs of Ramesses II's Queen and Prince Discovered, Shedding Light on Ancient Egypt's Golden Age",
-   "source": "news.sbs.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50S1BIM1ZGYWVkNnZGLXdVQ0M3YkxuMFRUVkhkdlVacEYxLVNfdHczNzdOZldGNkpWRzVtZUFFdWhyY2k0a2NPRTFRTnhqUzlLaUh0aHd0V1dDaUJjemVPOFhJbGpBMk1hS0s0SFBB?oc=5",
-   "published": "2026-12-22 01:42 UTC",
-   "age_h": 8.3,
+   "title": "PM: Exceptional archaeological discovery in south Saqqara highlights Egypt’s rich heritage",
+   "source": "الهيئة العامة للاستعلامات",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZG1vb0lybkYzb0RVXy1WMHlqS0NjWG9McGJIU3VZMEVsbERPb0lPRXFHakp3b2tsY3dwaUJ4Z0hsN3VYMmZKVzlLMEM3bkdEcERSUjNiRFhQR3BaOHMwYUNmdmpPcDZFdlF1UWhfTkVSOHAyazM1SGNpM1NTNlMxQnRqTnRpQUZwNFV6akdkVlVMT0gwZFNHbnItSzFucmFzdkJhZHE5VFcxWjdNUjVjOEdPZC11UmZtdHJhbkZYNVVHYzBPOF9JVXZn?oc=5",
+   "published": "2026-12-23 08:34 UTC",
+   "age_h": 1.3,
    "score": 85,
-   "why": "Tombs of Ramesses II's queen and prince reveal golden age details — high public interest, real evidence",
-   "searchable_name": "Tombs of Ramesses II's Queen and Prince Discovered"
+   "why": "Official Egyptian PM confirms exceptional discovery in south Saqqara — government-backed, fresh, and specific",
+   "searchable_name": "Exceptional archaeological discovery in south Saqqara"
   }
  ],
  "short": {
-  "title": "Saqqara Royal Tombs Linked to Ramses II #Shorts",
-  "title_plain": "Saqqara Royal Tombs Linked to Ramses II",
-  "hook": "Scientists just uncovered royal tombs linked to Ramses II at Saqqara - and it changes our understanding of royal burial traditions.",
+  "title": "Saqqara Burial Shaft: Royal Tomb Found Deep #Shorts",
+  "title_plain": "Saqqara Burial Shaft: Royal Tomb Found Deep",
+  "hook": "A 3,200-year-old burial shaft in Saqqara holds sarcophagi linked to Ramses II’s family.",
   "overlay": [
-   "ROYAL TOMBS",
-   "SAQQARA SECRETS"
+   "BURIAL SHAFT",
+   "UNDER SAQQARA SANDS"
   ],
   "script": [
-   "Scientists just uncovered royal tombs linked to Ramses II at Saqqara - and it changes our understanding of royal burial traditions.",
-   "Three pink granite sarcophagi were found, including ones for Queen Isetnofret I and Prince Khaemwaset.",
-   "The prince's sarcophagus shows early preparation, possibly indicating burial plans began in youth.",
-   "These tombs suggest Khaemwaset may have been buried near the Serapeum, challenging previous theories.",
-   "New evidence supports Isetnofret I's royal status through inscriptions on her sarcophagus.",
-   "Funerary objects hint at ancient beliefs in protection and rebirth in the afterlife.",
-   "Was Khaemwaset buried in the Serapeum or at Saqqara?",
+   "A 3,200-year-old burial shaft in Saqqara holds sarcophagi linked to Ramses II’s family.",
+   "One bears Queen Isetnofret I’s name; another her son Prince Khaemwaset’s.",
+   "A third sarcophagus with Khaemwaset’s titles lies in a sealed chamber with canopic jars and amulets.",
+   "Excavations began in 2020, revealing multiple shafts before this complex was found.",
+   "The tomb may have been prepared early in Khaemwaset’s life, though not confirmed.",
+   "Was Khaemwaset truly buried in the Serapeum—or here in the royal necropolis?",
    "Tap the link below for the full case file."
   ],
-  "description": "Saqqara royal tombs linked to Ramses II include three pink granite sarcophagi, one for Queen Isetnofret I and another for Prince Khaemwaset. The discovery suggests burial arrangements may have been planned earlier than previously thought, with the prince's sarcophagus showing early preparation. Researchers are re-evaluating Khaemwaset’s burial site, possibly near the Serapeum. The findings provide new insight into royal family traditions and afterlife beliefs. Source: BeritaJejaring.co.id, https://beritajejaring.co.id/en/egypt-ramses-royal-tombs-saqqara\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons; ArchaiOptix / CC BY-SA 4.0 / Wikimedia Commons; Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #saqqara #Shorts",
+  "description": "A 3,200-year-old burial shaft was uncovered in Saqqara’s Tabbet al-Geish area, containing sarcophagi linked to Queen Isetnofret I and Prince Khaemwaset of Ramses II’s family. One sarcophagus bears the name of the queen, another that of her son, and a third in a sealed chamber with his titles. Researchers suggest the tomb may have been prepared early in Khaemwaset’s life, but confirmation requires further study. The site was excavated over five years by Egypt’s Supreme Council of Antiquities and Misr University. Earlier theories placed Khaemwaset’s burial near the Serapeum, but this find offers a new possibility. Source: Smithsonian, https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/\nFull case file: https://youtu.be/BDB2DcM3w14\nSome visuals are AI illustrations.\n#archaeology #egypt #Shorts",
   "tags": [
    "ancient egypt",
    "saqqara",
    "ramses ii",
-   "royal tombs",
-   "pharaohs",
-   "archaeology",
    "khaemwaset",
-   "isetonofret i",
-   "burial traditions",
-   "egyptian tombs"
+   "burial shaft",
+   "royal necropolis",
+   "pharaoh tombs",
+   "egypt archaeology",
+   "new kingdom",
+   "sarcophagi"
   ],
-  "tags_csv": "ancient egypt, saqqara, ramses ii, royal tombs, pharaohs, archaeology, khaemwaset, isetonofret i, burial traditions, egyptian tombs",
-  "pinned_comment": "Was Khaemwaset buried in the Serapeum or at Saqqara? The prince’s sarcophagus shows early preparation, suggesting burial plans began in youth. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "tags_csv": "ancient egypt, saqqara, ramses ii, khaemwaset, burial shaft, royal necropolis, pharaoh tombs, egypt archaeology, new kingdom, sarcophagi",
+  "pinned_comment": "Was Khaemwaset buried in the Serapeum or at Saqqara? A third sarcophagus with his name was found in a sealed chamber, suggesting a new burial site. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
    "id": "BDB2DcM3w14",
@@ -77,45 +76,37 @@
    "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "BeritaJejaring.co.id",
-   "url": "https://beritajejaring.co.id/en/egypt-ramses-royal-tombs-saqqara",
-   "headline": "Egypt Uncovers Royal Tombs Linked to Ramses II at Saqqara",
-   "published": "2026-12-22 09:05 UTC"
+   "name": "Smithsonian",
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+   "headline": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+   "published": "2026-12-22 20:55 UTC"
   },
-  "duration_s": 51.5,
-  "size_mb": 42.1,
+  "duration_s": 42.9,
+  "size_mb": 23.7,
   "voice": "kokoro-narrator",
-  "credits": [
-   {
-    "credit": "Photo: Vyacheslav Argenberg / CC BY 4.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Saqqara,_Ancient_Egypt.jpg"
-   },
-   {
-    "credit": "Photo: ArchaiOptix / CC BY-SA 4.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Relief_cut_from_pillar_of_the_tomb_of_Ramsesemperre_at_Saqqara_-_Bologna_MCA_EG_1913.jpg"
-   },
-   {
-    "credit": "Photo: Gary Todd from Xinzheng, China / CC0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Amulets_Inlaid_with_Glass,_from_Funerary_Offering_of_a_King,_30th_Dynasty_(28335693376).jpg"
-   }
-  ],
+  "credits": [],
   "visuals": [
-   "photo",
-   "photo",
    "ai",
-   "photo",
    "ai",
-   "photo",
-   "photo"
+   "ai",
+   "ai",
+   "ai",
+   "ai"
   ],
   "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261222-r56/AncientMachines-Short-20261222.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261222-r56",
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261223-r57/AncientMachines-Short-20261223.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261223-r57",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261222.mp4",
+  "file": "AncientMachines-Short-20261223.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-23",
+   "title": "Saqqara Burial Shaft: Royal Tomb Found Deep #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261223-r57",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261223-r57/AncientMachines-Short-20261223.mp4"
+  },
   {
    "date": "2026-12-22",
    "title": "Saqqara Royal Tombs Linked to Ramses II #Shorts",
@@ -193,12 +184,6 @@
    "title": "492-Foot Wooden Structure Under Adriatic Sea #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261210-r44",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261210-r44/AncientMachines-Short-20261210.mp4"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Teranothis: Stone Coffins With Gold Tongues #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261209-r43",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261209-r43/AncientMachines-Short-20261209.mp4"
   }
  ],
  "llm_calls": 4,
