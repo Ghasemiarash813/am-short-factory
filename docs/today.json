@@ -1,74 +1,75 @@
 {
- "date": "2026-12-23",
- "generated_at_utc": "2026-12-23 09:49 UTC",
- "generated_at_tehran": "2026-12-23 13:19",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/51301841607",
+ "date": "2026-12-24",
+ "generated_at_utc": "2026-12-24 10:07 UTC",
+ "generated_at_tehran": "2026-12-24 13:37",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/51561984700",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
-   "source": "Smithsonian",
-   "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
-   "published": "2026-12-22 20:55 UTC",
-   "age_h": 12.9,
-   "score": 98,
-   "why": "New royal burial shaft with son of Ramses II in Saqqara — previously unknown, high significance",
-   "searchable_name": "Burial shaft of son of Ramses II in Saqqara"
-  },
-  {
-   "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
-   "source": "Phys.org",
-   "link": "https://phys.org/news/2026-12-archaeologists-egypt-burial-shaft-linked.html",
-   "published": "2026-12-21 15:50 UTC",
-   "age_h": 42.0,
+   "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+   "source": "Live Science",
+   "link": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
+   "published": "2026-12-23 19:17 UTC",
+   "age_h": 14.8,
    "score": 95,
-   "why": "Same discovery as #0 but from Phys.org — independent confirmation, strong credibility",
-   "searchable_name": "Burial shaft linked to son of King Ramses II in Egypt"
+   "why": "3,200-year-old tomb of Ramesses II's son reveals unprecedented royal burial in Egypt; previously unknown royal lineage; high visual impact",
+   "searchable_name": "Tomb of Ramesses II's son Egypt"
   },
   {
-   "title": "PM: Exceptional archaeological discovery in south Saqqara highlights Egypt’s rich heritage",
-   "source": "الهيئة العامة للاستعلامات",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZG1vb0lybkYzb0RVXy1WMHlqS0NjWG9McGJIU3VZMEVsbERPb0lPRXFHakp3b2tsY3dwaUJ4Z0hsN3VYMmZKVzlLMEM3bkdEcERSUjNiRFhQR3BaOHMwYUNmdmpPcDZFdlF1UWhfTkVSOHAyazM1SGNpM1NTNlMxQnRqTnRpQUZwNFV6akdkVlVMT0gwZFNHbnItSzFucmFzdkJhZHE5VFcxWjdNUjVjOEdPZC11UmZtdHJhbkZYNVVHYzBPOF9JVXZn?oc=5",
-   "published": "2026-12-23 08:34 UTC",
-   "age_h": 1.3,
-   "score": 85,
-   "why": "Official Egyptian PM confirms exceptional discovery in south Saqqara — government-backed, fresh, and specific",
-   "searchable_name": "Exceptional archaeological discovery in south Saqqara"
+   "title": "First Known Votive Stele of Mesopotamia’s Moon God Found in an Ancient Grave in Türkiye",
+   "source": "Arkeonews",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekZkYmNXbHpBYld2Sml6ZXVFdnVZUVQyeERxMzF4cUt0dkhHVl96ZHM5cVNUeVYtV2J1WEMxT2JiMXNNQUFBR0JBLTdFbDA5WWR4WUZYX3ItWFoxSzh3QzRTaGREWFFRYzJGUXBsbDBUVTYzcWtVSS1NNHpZVV9fY3Zaa3Job1lSdUJNdEFDRXNBbFV1ZUlzcFhYU1FRZDJOSlFqanp2dzdLNUlPQVE?oc=5",
+   "published": "2026-12-23 22:41 UTC",
+   "age_h": 11.4,
+   "score": 88,
+   "why": "First known votive stele of Mesopotamia’s moon god found in Turkey — rare, ancient, and unexpected religious artifact",
+   "searchable_name": "First known votive stele of Moon God Mesopotamia"
+  },
+  {
+   "title": "At a 12,000-year-old village site in northern Israel, archaeologists found a clay figurine 1.5 inches tall. It shows a woman with a goose on her back, and a fingerprint is still on it",
+   "source": "Futura, le média qui explore le monde",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNWHdqaUtGWWJJUmR2OFlWTTR4UWJTMDN0UVVIWTdSR054RjFPTzJpTlJrRmZMNkdPN2R2TTFlaXBfNy1iOGd0Z3Zjb0xJbmVKY3lMS0NwanNhUVFtRk54cFA2Ums2SkxjYmFLVlZGMVRhX3FjWnFpR3YtYUxWXzN5TkFMdkFHWlBnMVRRUXl1b21jYVp4aEc2Qk9PYk04U2R2a1ZFWlZQTXFzZ0p5cF9ZWngxRGFwcDFWYW5NTWdkX0tPYnRYeTc3Ymk0MmJwYnUtc05YZDAwZlVVQXNWT0N6ZEpHWDBHTml3b3EwT3VXcE5vUDhtMWJnY0FZVzBNVWRTMW44dFgzRk84aFVyd2ZXTkV2ckUzNG9ydW5JWV9mZFcydHo4V0dBMXA1cktyU1BmNU1CNEhKTFFyUV8ybkdZR0FiVGs?oc=5",
+   "published": "2026-12-23 22:07 UTC",
+   "age_h": 12.0,
+   "score": 82,
+   "why": "12,000-year-old clay figurine with fingerprint in Israel — rare, personal, and visually striking early human artifact",
+   "searchable_name": "12,000-year-old clay figurine with fingerprint Israel"
   }
  ],
  "short": {
-  "title": "Saqqara Burial Shaft: Royal Tomb Found Deep #Shorts",
-  "title_plain": "Saqqara Burial Shaft: Royal Tomb Found Deep",
-  "hook": "A 3,200-year-old burial shaft in Saqqara holds sarcophagi linked to Ramses II’s family.",
+  "title": "Khaemwaset's Tomb: Prince, Priest, or Explorer? #Shorts",
+  "title_plain": "Khaemwaset's Tomb: Prince, Priest, or Explorer?",
+  "hook": "A 3,200-year-old tomb of Prince Khaemwaset was found in Saqqara.",
   "overlay": [
-   "BURIAL SHAFT",
-   "UNDER SAQQARA SANDS"
+   "KAEMWASET'S TOMB",
+   "SAQQARA HILL"
   ],
   "script": [
-   "A 3,200-year-old burial shaft in Saqqara holds sarcophagi linked to Ramses II’s family.",
-   "One bears Queen Isetnofret I’s name; another her son Prince Khaemwaset’s.",
-   "A third sarcophagus with Khaemwaset’s titles lies in a sealed chamber with canopic jars and amulets.",
-   "Excavations began in 2020, revealing multiple shafts before this complex was found.",
-   "The tomb may have been prepared early in Khaemwaset’s life, though not confirmed.",
-   "Was Khaemwaset truly buried in the Serapeum—or here in the royal necropolis?",
+   "A 3,200-year-old tomb of Prince Khaemwaset was found in Saqqara.",
+   "It contains two sarcophagi — one for the prince, one for his mother Isetnofret.",
+   "One sarcophagus bears an inscription donated by Khaemwaset to his brother Ramesses.",
+   "Khaemwaset, son of Ramesses II, was high priest of Ptah and restored ancient pyramids.",
+   "He also restored a 4th dynasty prince's statue, showing early archaeological interest.",
+   "Folk tales from over a thousand years later depict him as a prince with magical adventures.",
+   "Did he truly restore pyramids — or just preserve family legacy?",
    "Tap the link below for the full case file."
   ],
-  "description": "A 3,200-year-old burial shaft was uncovered in Saqqara’s Tabbet al-Geish area, containing sarcophagi linked to Queen Isetnofret I and Prince Khaemwaset of Ramses II’s family. One sarcophagus bears the name of the queen, another that of her son, and a third in a sealed chamber with his titles. Researchers suggest the tomb may have been prepared early in Khaemwaset’s life, but confirmation requires further study. The site was excavated over five years by Egypt’s Supreme Council of Antiquities and Misr University. Earlier theories placed Khaemwaset’s burial near the Serapeum, but this find offers a new possibility. Source: Smithsonian, https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/\nFull case file: https://youtu.be/BDB2DcM3w14\nSome visuals are AI illustrations.\n#archaeology #egypt #Shorts",
+  "description": "A 3,200-year-old tomb of Prince Khaemwaset was discovered in Saqqara, Egypt. It contains two sarcophagi, one for the prince and one for his mother Isetnofret. One sarcophagus has an inscription indicating Khaemwaset donated it to his brother Ramesses. The prince was high priest of Ptah and is credited with restoring pyramids and a statue of a 4th dynasty prince. Some folk tales from over a thousand years later feature him in magical adventures. Source: Live Science, https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Leopold Carl Müller / CC BY-SA 2.5 / Wikimedia Commons; Rodolfo Valverde / CC BY-SA 2.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientegypt #khaemwaset #saqqara #Shorts",
   "tags": [
    "ancient egypt",
-   "saqqara",
-   "ramses ii",
    "khaemwaset",
-   "burial shaft",
-   "royal necropolis",
-   "pharaoh tombs",
-   "egypt archaeology",
-   "new kingdom",
-   "sarcophagi"
+   "saqqara",
+   "ramesses ii",
+   "hieroglyphs",
+   "pyramid restoration",
+   "egyptian tombs",
+   "pharaohs",
+   "archaeology",
+   "memphis"
   ],
-  "tags_csv": "ancient egypt, saqqara, ramses ii, khaemwaset, burial shaft, royal necropolis, pharaoh tombs, egypt archaeology, new kingdom, sarcophagi",
-  "pinned_comment": "Was Khaemwaset buried in the Serapeum or at Saqqara? A third sarcophagus with his name was found in a sealed chamber, suggesting a new burial site. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "tags_csv": "ancient egypt, khaemwaset, saqqara, ramesses ii, hieroglyphs, pyramid restoration, egyptian tombs, pharaohs, archaeology, memphis",
+  "pinned_comment": "Was Khaemwaset a true pioneer of archaeology, or just a royal with a fascination for the past? He restored pyramids and a 4th dynasty statue, suggesting early archaeological work. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
   "end_question": "What do you think?",
   "related_video": {
    "id": "BDB2DcM3w14",
@@ -76,31 +77,47 @@
    "url": "https://youtu.be/BDB2DcM3w14"
   },
   "source": {
-   "name": "Smithsonian",
-   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
-   "headline": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
-   "published": "2026-12-22 20:55 UTC"
+   "name": "Live Science",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
+   "headline": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+   "published": "2026-12-23 19:17 UTC"
   },
-  "duration_s": 42.9,
-  "size_mb": 23.7,
+  "duration_s": 46.0,
+  "size_mb": 35.8,
   "voice": "kokoro-narrator",
-  "credits": [],
+  "credits": [
+   {
+    "credit": "Photo: Leopold Carl Müller / CC BY-SA 2.5 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Apis_(1878)_-_TIMEA.jpg"
+   },
+   {
+    "credit": "Photo: Rodolfo Valverde / CC BY-SA 2.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Prince_Khaemwaset_follows_Ramesses_III_in_Tomb_QV44.jpg"
+   }
+  ],
   "visuals": [
    "ai",
+   "photo",
    "ai",
-   "ai",
-   "ai",
-   "ai",
+   "photo",
+   "photo",
+   "photo",
    "ai"
   ],
   "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261223-r57/AncientMachines-Short-20261223.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261223-r57",
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261224-r58/AncientMachines-Short-20261224.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261224-r58",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261223.mp4",
+  "file": "AncientMachines-Short-20261224.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-24",
+   "title": "Khaemwaset's Tomb: Prince, Priest, or Explorer? #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261224-r58",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261224-r58/AncientMachines-Short-20261224.mp4"
+  },
   {
    "date": "2026-12-23",
    "title": "Saqqara Burial Shaft: Royal Tomb Found Deep #Shorts",
@@ -178,12 +195,6 @@
    "title": "Sahure's Buried Chamber Found in Abusir #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261211-r45",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261211-r45/AncientMachines-Short-20261211.mp4"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "492-Foot Wooden Structure Under Adriatic Sea #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261210-r44",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261210-r44/AncientMachines-Short-20261210.mp4"
   }
  ],
  "llm_calls": 4,
