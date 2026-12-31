@@ -1,113 +1,130 @@
 {
- "date": "2026-12-30",
- "generated_at_utc": "2026-12-30 10:34 UTC",
- "generated_at_tehran": "2026-12-30 14:04",
- "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/52731683563",
+ "date": "2026-12-31",
+ "generated_at_utc": "2026-12-31 10:36 UTC",
+ "generated_at_tehran": "2026-12-31 14:06",
+ "run_url": "https://github.com/Ghasemiarash813/am-short-factory/actions/runs/52949015831",
  "status": "ok",
  "message": "",
  "candidates": [
   {
-   "title": "Unusual Double-Doored Temple Unearthed in Greece",
-   "source": "Archaeology Magazine",
-   "link": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
-   "published": "2026-12-29 18:00 UTC",
-   "age_h": 16.6,
+   "title": "Archaeologists have discovered the burial site of a woman wearing an upside-down diadem: what did this strange ritual mean?",
+   "source": "www.unian.info",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR210Zkx3T3gwbXBHLURPcXB0bFNVaUhkd0VVLVlmMmdKT0Z4eHdxSUplMWZsb3M2OEg5X2c5MmpyS2hqWldZelliRHFiejZGRzZSRzlac194Rk9KQWtWdUoxVWRTcFdxZEdRWUttajZRcTB2bjY4N2ZlMDUtemE3TlBwQ0VmdVlaN1BpaldmeVVUR0pEa0hnVno5RlNrSldY?oc=5",
+   "published": "2026-12-31 07:41 UTC",
+   "age_h": 2.9,
    "score": 95,
-   "why": "Unusual double-doored temple in Greece reveals ancient architectural mystery; credible source, specific location, and 'this shouldn't exist' tension",
-   "searchable_name": "Unusual Double-Doored Temple at Tenea, Greece"
+   "why": "Woman buried with upside-down diadem challenges ancient burial rituals; rare, visual, and mysterious",
+   "searchable_name": "Woman with upside-down diadem burial site"
   },
   {
-   "title": "An ancient temple with two entrances that may have been connected to the underworld was found in Greece",
-   "source": "Українські Національні Новини (УНН)",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVl93RktiWnhXeUVMQUJfLTd3VnVYazdtZlgzdVJnQWxqaEU5VkNBQmh5UDdCWTdjQ2t6MVprUFkzSlBxYmh4N21aVGtma1JZZmxMbUJOR3N3NlBTRk5ZMWUxODdYaUlFV0hLUm1LVW43M0JTT0xLVkdCLUhUamJxZF9oT3QtTTA0dHFDRkI1eG9TblRVRWV2NHB4dktmcU5KYnBBb2hGVHA2QWlwNVNnR3hLSTJobXBoaDhocF9fMFU5ZGdC0gHDAUFVX3lxTE5pTmhmejM1SVpJczRudllmd3ViLXhJeF9BcEhvYTFBZUxmUW5USkpncE13djh3V2hWYjYzVUFLVTR1Y1VrNUhPdGNLSGI0SWY5Qk1qNzZIeTBOMHJicC12akxuSVIxOU9mbFY4R3FTX0Q1eFdLZXhhbzRwRS1zMG5Bd2JXa0NRXzh5ekg2X19ReEc3ZjhjSVY2ekx5SzVJVzBTb3N5a0twdVRWd0dMR3lVbVRrY3lrS1pxalhhcnFxLXhhTQ?oc=5",
-   "published": "2026-12-30 04:05 UTC",
-   "age_h": 6.5,
+   "title": "Storage Pits Discovered in a Mysterious Underground Complex Guarded by Massive Stone Doors in Armenia",
+   "source": "Arkeonews",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWNxTEhVM3ZxVzA2ajIwQl9paGJxdUNSXzcxVHhDX2dNSEJFNTYyNjA2NXA0cXhkR2tRMUZ1aUY3cDYzaDJHclRaXzczcjE0ZXVxc3RUQlJzQ2dKcGg3cXV6bzJTWVBQV2N6MHhibnl1VXVqZ3JJamh6b2lLU0luUlpxM2RtLVpYbWd1ODJ2bHJ4cFBWN05xdUFMQTN1WFdDa0ZKaVAwNVpPcjRwc2xiSHFEX2VxaUF0SG1ra2RiVWVVdw?oc=5",
+   "published": "2026-12-30 22:02 UTC",
+   "age_h": 12.6,
    "score": 90,
-   "why": "Ancient two-entrance temple linked to underworld in Greece — rare, mysterious, and contradicts known temple designs; strong visual and mythological intrigue",
-   "searchable_name": "Two-Entrance Temple in Greece"
+   "why": "Mysterious underground complex with massive stone doors in Armenia raises questions about purpose and access",
+   "searchable_name": "Underground complex with massive stone doors in Armenia"
   },
   {
-   "title": "Excavations at Tenea reveal Archaic Greek temple and luxurious Roman building",
-   "source": "HeritageDaily",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRnJNbVFwWnFMMGo2ZklnVXZ3WlVlS2ZtM2dwQWhBYmMwb1VRQldNUTRQWWdNVnE0d3hLTGV4dWxXWUlLVlJndTlLU0pQWGpnam9Tdk5sUDFqQjhBOGVDOTVqbHVGTTRPMW1PYlRGclo2ZUNiUjV3YzBYdGRRMERSTlpSR0NIdUxyVTdMQS1qblpDM3RIaHczUUFIZGZxaE9VemdiZzJUNzBuS3dLR3JUTTQ2d01zRGU2RjM4WHg1RQ?oc=5",
-   "published": "2026-12-29 21:32 UTC",
-   "age_h": 13.0,
+   "title": "Lost Great Church of Jesus larger than the White House uncovered after 1,000 years buried beneath desert",
+   "source": "GB News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvZ2YyTzkxMm8zYjdVenpsMEMyQ0NTeHRzX2ZuV2tPSTdRQ3czckk0cVM2TVJaNU1jZ3R1eXhxMG1tRlhOeVVhc09aRENyeG80Z0tYaHNvQ2pSVG5zUXdLLWg5YXZONmpBZXdqSkdrSjZmclh2NF9SODlTSGF4UQ?oc=5",
+   "published": "2026-12-31 04:58 UTC",
+   "age_h": 5.6,
    "score": 85,
-   "why": "Excavations at Tenea reveal Archaic Greek temple and Roman building — rare combination, specific site, and architectural anomaly",
-   "searchable_name": "Tenea Temple Excavations, Greece"
+   "why": "Lost Great Church of Jesus found under desert—size and age defy expectations; credible source (GB News)",
+   "searchable_name": "Lost Great Church of Jesus beneath desert"
   }
  ],
  "short": {
-  "title": "Tenea Temple: Double Doorway Found in Greece #Shorts",
-  "title_plain": "Tenea Temple: Double Doorway Found in Greece",
-  "hook": "A 700–480 B.C. temple in Tenea has a double doorway.",
+  "title": "Lady with Upside-Down Diadem Found in Greece #Shorts",
+  "title_plain": "Lady with Upside-Down Diadem Found in Greece",
+  "hook": "Archaeologists found a 7th century B.C. woman buried with an upside-down bronze diadem.",
   "overlay": [
-   "TEMPLE DOOR",
-   "DOUBLE ENTRANCE"
+   "UPSIDE-DOWN DIAMOND",
+   "IN A GREEK GRAVE"
   ],
   "script": [
-   "A 700–480 B.C. temple in Tenea has a double doorway.",
-   "Most Greek temples had one entrance, but this one has two.",
-   "The double doors hint at underworld or oracle connections.",
-   "Experts still don’t know which deity it honored or why the design was chosen.",
-   "It stood on a 2,500-foot hilltop with panoramic views.",
-   "Tenea was founded by Trojan War prisoners and grew into Corinthia’s key city.",
-   "Could twin doorways reflect a deeper spiritual or political meaning?",
+   "Archaeologists found a 7th century B.C. woman buried with an upside-down bronze diadem.",
+   "The diadem shows lions lying on their backs due to the upside-down placement — a reversal of traditional royal symbols.",
+   "In ancient culture, such lions symbolized royal power, but here they are shown on their backs due to the diadem's orientation.",
+   "Researchers suggest the inversion may mark the end of a noblewoman's rule.",
+   "A young girl in the same tomb wore a similar diadem — possibly a relative.",
+   "The burial site dates to the Archaic and Classical periods, located 6 km north of the sanctuary of Apollo Ptoios.",
+   "The upside-down diadem may have signified the definitive end of her rule.",
+   "Was the upside-down diadem a sign of downfall or rebirth?",
    "Tap the link below for the full case file."
   ],
-  "description": "An Archaic-period temple at Tenea, Greece, dating to 700–480 B.C., features a double doorway—uncommon for Greek temples. Experts suggest it may relate to chthonic cults or oracles, though no definitive deity is confirmed. The structure was located on a 2,500-foot hilltop. Researchers remain unsure of its full religious purpose. Source: Archaeology Magazine, https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/\nFull case file: https://youtu.be/BDB2DcM3w14\nImages: Norbert Nagel / CC BY-SA 3.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#ancientgreece #archaeology #shorts #Shorts",
+  "description": "A burial site near Lake Kopais, Greece, revealed a 7th century B.C. woman with an upside-down bronze diadem. The lions on the diadem are shown lying on their backs, a reversal of traditional royal imagery. Researchers speculate this may indicate the end of her rule during political shifts in the mid-7th century B.C. A nearby grave of a four-year-old girl wore similar jewelry, suggesting a familial link. These findings reflect the cultural and social changes of the Archaic and Classical periods. Source: unian.info, https://www.unian.info/en/science/archaeologists-have-discovered-the-burial-site-of-a-woman-we-8126\nFull case file: https://youtu.be/MPYdONlD6A4\nImages: Unknown artistUnknown artist / Public domain / Wikimedia Commons; Carole Raddato from FRANKFURT, Germany / CC BY-SA 2.0 / Wikimedia Commons\nSome visuals are AI illustrations.\n#archaeology #ancientgreece #shorts #Shorts",
   "tags": [
    "ancient greece",
-   "tenea",
    "archaeology",
-   "greek temples",
-   "architectural anomaly",
-   "underworld cults",
-   "archaic period",
-   "double doorway",
-   "corinthia",
-   "greek religion"
+   "greek burial",
+   "bronze diadem",
+   "ancient ritual",
+   "7th century bc",
+   "necropolis",
+   "lions on back",
+   "political change",
+   "greek nobility"
   ],
-  "tags_csv": "ancient greece, tenea, archaeology, greek temples, architectural anomaly, underworld cults, archaic period, double doorway, corinthia, greek religion",
-  "pinned_comment": "Was the double doorway for ritual entry or symbolic balance? Experts still debate. Full case file: Filippo Biondi's Pyramid Scan: Aliens or Science? (link above)",
+  "tags_csv": "ancient greece, archaeology, greek burial, bronze diadem, ancient ritual, 7th century bc, necropolis, lions on back, political change, greek nobility",
+  "pinned_comment": "Was the upside-down diadem a sign of political downfall or a symbolic rebirth? The girl’s similar jewelry suggests a familial connection. Full case file: The Bronze Ring Nobody Can Explain (link above)",
   "end_question": "What do you think?",
   "related_video": {
-   "id": "BDB2DcM3w14",
-   "title": "Filippo Biondi's Pyramid Scan: Aliens or Science?",
-   "url": "https://youtu.be/BDB2DcM3w14"
+   "id": "MPYdONlD6A4",
+   "title": "The Bronze Ring Nobody Can Explain",
+   "url": "https://youtu.be/MPYdONlD6A4"
   },
   "source": {
-   "name": "Archaeology Magazine",
-   "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
-   "headline": "Unusual Double-Doored Temple Unearthed in Greece",
-   "published": "2026-12-29 18:00 UTC"
+   "name": "www.unian.info",
+   "url": "https://www.unian.info/en/science/archaeologists-have-discovered-the-burial-site-of-a-woman-we-8126",
+   "headline": "Archaeologists have discovered the burial site of a woman wearing an upside-down diadem: what did this strange ritual mean?",
+   "published": "2026-12-31 07:41 UTC"
   },
-  "duration_s": 37.5,
-  "size_mb": 24.0,
+  "duration_s": 55.5,
+  "size_mb": 27.1,
   "voice": "kokoro-narrator",
   "credits": [
    {
-    "credit": "Photo: Norbert Nagel / CC BY-SA 3.0 / Wikimedia Commons",
-    "page": "https://commons.wikimedia.org/wiki/File:Hera_temple_II_-_Paestum_-_Poseidonia_-_July_13th_2013_-_04.jpg"
+    "credit": "Photo: Unknown artistUnknown artist / Public domain / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Greek_diadem_Louvre_Bj119.jpg"
+   },
+   {
+    "credit": "Photo: Carole Raddato from FRANKFURT, Germany / CC BY-SA 2.0 / Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Sophocles,_Roman_copy_after_a_Greek_original_of_the_4th_century_BC,_Musei_Capitolini,_Rome_(9664701836).jpg"
    }
   ],
   "visuals": [
    "ai",
-   "ai",
+   "photo",
    "ai",
    "photo",
    "ai",
-   "ai",
-   "ai"
+   "photo",
+   "photo",
+   "photo"
   ],
-  "fact_check": [],
-  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261230-r64/AncientMachines-Short-20261230.mp4",
-  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261230-r64",
+  "fact_check": [
+   "The line 'The diadem shows lions lying on their backs — a reversal of traditional royal symbols.' fails because the article states the lions are depicted lying on their backs due to the upside-down placement, not because of a reversal of traditional symbols. The article does not claim the lions 'face backward' or that this is a reversal of tradition; it only says the diadem was upside down, and thus the lions appear on their backs.",
+   "The line 'In ancient culture, such lions symbolized royal power, but here they face backward.' fails because the article says lions symbolized royal power, but does not state they 'face backward' — this is a misrepresentation. The article says the diadem was upside down, so the lions are shown on their backs, not that they 'face backward'.",
+   "The line 'The burial site dates to the Archaic and Classical periods, near Apollo Ptoios.' fails because the article says the necropolis dates to the Archaic and Classical periods and is located near Apollo Ptoios, but the burial site (specifically the woman's grave) dates to the second half of the 7th century B.C. The narration incorrectly generalizes the entire site to 'date to' those periods and places it 'near Apollo Ptoios' without specifying it's 6 km north of the sanctuary — this is not fully supported.",
+   "The line 'Was the upside-down diadem a sign of political rebellion or royal downfall?' fails because the article does not present this as a speculative question. It explicitly states researchers speculate the inversion may symbolize the fall or abdication of the ruler, and Live Science refers to her as a noblewoman stripped of power. The narration frames it as a question, which introduces uncertainty not present in the article."
+  ],
+  "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261231-r65/AncientMachines-Short-20261231.mp4",
+  "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261231-r65",
   "poster": "poster.jpg",
-  "file": "AncientMachines-Short-20261230.mp4",
+  "file": "AncientMachines-Short-20261231.mp4",
   "model": "Qwen3-4B-Instruct-2507 (local llama.cpp)"
  },
  "archive": [
+  {
+   "date": "2026-12-31",
+   "title": "Lady with Upside-Down Diadem Found in Greece #Shorts",
+   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261231-r65",
+   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261231-r65/AncientMachines-Short-20261231.mp4"
+  },
   {
    "date": "2026-12-30",
    "title": "Tenea Temple: Double Doorway Found in Greece #Shorts",
@@ -185,12 +202,6 @@
    "title": "Erra Epic: Hidden War Order Revealed #Shorts",
    "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261218-r52",
    "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261218-r52/AncientMachines-Short-20261218.mp4"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Jerusalem Rain Channel Solves 160-Year Mystery #Shorts",
-   "release_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/tag/short-20261217-r51",
-   "video_url": "https://github.com/Ghasemiarash813/am-short-factory/releases/download/short-20261217-r51/AncientMachines-Short-20261217.mp4"
   }
  ],
  "llm_calls": 4,
